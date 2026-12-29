@@ -1,0 +1,4052 @@
+{
+  "nodes": [
+    {
+      "id": "f2-ab",
+      "name": "AB-02 JUNCTION (2nd Floor)",
+      "teName": "AB-02 (2nd Floor)",
+      "aliases": [
+        "ab-02",
+        "ab02",
+        "ab-02 ab-02 junction",
+        "ab hub 2",
+        "ab 02",
+        "left hub 2nd floor"
+      ],
+      "category": "facility",
+      "floor": 2,
+      "wing": "AB Hub",
+      "roomCode": "AB-02",
+      "floorInfo": "2nd Floor • West Junction",
+      "coords": {
+        "x": 274,
+        "y": 300
+      }
+    },
+    {
+      "id": "f2-ef",
+      "name": "EF-02 JUNCTION (2nd Floor)",
+      "teName": "EF-02 (2nd Floor)",
+      "aliases": [
+        "ef-02",
+        "ef02",
+        "ef-02 ef-02 junction",
+        "ef hub 2",
+        "ef 02",
+        "right hub 2nd floor"
+      ],
+      "category": "facility",
+      "floor": 2,
+      "wing": "EF Hub",
+      "roomCode": "EF-02",
+      "floorInfo": "2nd Floor • East Junction",
+      "coords": {
+        "x": 626,
+        "y": 300
+      }
+    },
+    {
+      "id": "f2-stairs-left",
+      "name": "West Stairs Landing (2nd Floor)",
+      "teName": "వెస్ట్ స్టెయిర్స్ (2nd Floor)",
+      "aliases": [
+        "west stairs 2",
+        "left stairs 2",
+        "landing 2"
+      ],
+      "category": "stairs",
+      "floor": 2,
+      "wing": "Prudhvi/Vayu Landing",
+      "roomCode": "ST-W2",
+      "coords": {
+        "x": 298,
+        "y": 266
+      }
+    },
+    {
+      "id": "f2-lift",
+      "name": "Lift & East Stairs (2nd Floor)",
+      "teName": "లిఫ్ట్ & ఈస్ట్ స్టెయిర్స్ (2nd Floor)",
+      "aliases": [
+        "lift 2",
+        "elevator 2",
+        "east stairs 2",
+        "teja lift 2"
+      ],
+      "category": "lift",
+      "floor": 2,
+      "wing": "Teja/Varun Lift",
+      "roomCode": "LIFT-F2",
+      "coords": {
+        "x": 586,
+        "y": 274
+      }
+    },
+    {
+      "id": "f2-a21",
+      "name": "A-21 CSE STAFF ROOM-2 (2nd Floor, Aakash Block)",
+      "teName": "A-21 (2nd Floor, Aakash Block)",
+      "aliases": [
+        "a-21",
+        "a21",
+        "a-21 cse staff room-2",
+        "aakash block 2",
+        "cse staff room",
+        "cse staff room 2",
+        "cse staff"
+      ],
+      "category": "staff",
+      "floor": 2,
+      "wing": "Aakash Block",
+      "roomCode": "A-21",
+      "floorInfo": "2nd Floor • Aakash Block",
+      "coords": {
+        "x": 256.1,
+        "y": 384.5
+      }
+    },
+    {
+      "id": "f2-a22",
+      "name": "A-22 CENTRE FOR COMPUTING (2nd Floor, Aakash Block)",
+      "teName": "A-22 (2nd Floor, Aakash Block)",
+      "aliases": [
+        "a-22",
+        "a22",
+        "a-22 centre for computing",
+        "aakash block 2",
+        "centre for computing",
+        "center for computing",
+        "computing"
+      ],
+      "category": "lab",
+      "floor": 2,
+      "wing": "Aakash Block",
+      "roomCode": "A-22",
+      "floorInfo": "2nd Floor • Aakash Block",
+      "coords": {
+        "x": 223.6,
+        "y": 417.1
+      }
+    },
+    {
+      "id": "f2-a23",
+      "name": "A-23 LECTURE HALL (2nd Floor, Aakash Block)",
+      "teName": "A-23 (2nd Floor, Aakash Block)",
+      "aliases": [
+        "a-23",
+        "a23",
+        "a-23 lecture hall",
+        "aakash block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Aakash Block",
+      "roomCode": "A-23",
+      "floorInfo": "2nd Floor • Aakash Block",
+      "coords": {
+        "x": 191.1,
+        "y": 449.6
+      }
+    },
+    {
+      "id": "f2-a24",
+      "name": "A-24 LECTURE HALL (2nd Floor, Aakash Block)",
+      "teName": "A-24 (2nd Floor, Aakash Block)",
+      "aliases": [
+        "a-24",
+        "a24",
+        "a-24 lecture hall",
+        "aakash block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Aakash Block",
+      "roomCode": "A-24",
+      "floorInfo": "2nd Floor • Aakash Block",
+      "coords": {
+        "x": 158.5,
+        "y": 482.1
+      }
+    },
+    {
+      "id": "f2-b21a",
+      "name": "B-21(A) GENTS TOILET (2nd Floor, Vayu Block)",
+      "teName": "B-21(A) (2nd Floor, Vayu Block)",
+      "aliases": [
+        "b-21(a)",
+        "b-21",
+        "b21",
+        "b21a",
+        "b-21 gents toilet",
+        "vayu block 2",
+        "gents toilet 2nd floor",
+        "b-21a",
+        "boys washroom 2nd floor",
+        "washroom 2nd floor"
+      ],
+      "category": "toilet",
+      "floor": 2,
+      "wing": "Vayu Block",
+      "roomCode": "B-21(A)",
+      "floorInfo": "2nd Floor • Vayu Block",
+      "coords": {
+        "x": 268.1,
+        "y": 227.5
+      }
+    },
+    {
+      "id": "f2-b21b",
+      "name": "B-21(B) LADIES TOILET (2nd Floor, Vayu Block)",
+      "teName": "B-21(B) (2nd Floor, Vayu Block)",
+      "aliases": [
+        "b-21(b)",
+        "b-21",
+        "b21",
+        "b21b",
+        "b-21 ladies toilet",
+        "vayu block 2",
+        "ladies toilet 2nd floor",
+        "b-21b",
+        "girls washroom 2nd floor"
+      ],
+      "category": "toilet",
+      "floor": 2,
+      "wing": "Vayu Block",
+      "roomCode": "B-21(B)",
+      "floorInfo": "2nd Floor • Vayu Block",
+      "coords": {
+        "x": 251.2,
+        "y": 210.5
+      }
+    },
+    {
+      "id": "f2-b22",
+      "name": "B-22 LECTURE HALL (2nd Floor, Vayu Block)",
+      "teName": "B-22 (2nd Floor, Vayu Block)",
+      "aliases": [
+        "b-22",
+        "b22",
+        "b-22 lecture hall",
+        "vayu block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Vayu Block",
+      "roomCode": "B-22",
+      "floorInfo": "2nd Floor • Vayu Block",
+      "coords": {
+        "x": 226.4,
+        "y": 185.8
+      }
+    },
+    {
+      "id": "f2-b23",
+      "name": "B-23 LECTURE HALL (2nd Floor, Vayu Block)",
+      "teName": "B-23 (2nd Floor, Vayu Block)",
+      "aliases": [
+        "b-23",
+        "b23",
+        "b-23 lecture hall",
+        "vayu block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Vayu Block",
+      "roomCode": "B-23",
+      "floorInfo": "2nd Floor • Vayu Block",
+      "coords": {
+        "x": 193.9,
+        "y": 153.2
+      }
+    },
+    {
+      "id": "f2-b24",
+      "name": "B-24 LECTURE HALL (2nd Floor, Vayu Block)",
+      "teName": "B-24 (2nd Floor, Vayu Block)",
+      "aliases": [
+        "b-24",
+        "b24",
+        "b-24 lecture hall",
+        "vayu block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Vayu Block",
+      "roomCode": "B-24",
+      "floorInfo": "2nd Floor • Vayu Block",
+      "coords": {
+        "x": 161.4,
+        "y": 120.7
+      }
+    },
+    {
+      "id": "f2-c21",
+      "name": "C-21 EEE STAFF ROOM (2nd Floor, Prudhvi Block)",
+      "teName": "C-21 (2nd Floor, Prudhvi Block)",
+      "aliases": [
+        "c-21",
+        "c21",
+        "c-21 eee staff room",
+        "prudhvi block 2",
+        "eee staff room",
+        "eee staff"
+      ],
+      "category": "staff",
+      "floor": 2,
+      "wing": "Prudhvi Block",
+      "roomCode": "C-21",
+      "floorInfo": "2nd Floor • Prudhvi Block",
+      "coords": {
+        "x": 356.2,
+        "y": 230.2
+      }
+    },
+    {
+      "id": "f2-c22",
+      "name": "C-22 LECTURE HALL (2nd Floor, Prudhvi Block)",
+      "teName": "C-22 (2nd Floor, Prudhvi Block)",
+      "aliases": [
+        "c-22",
+        "c22",
+        "c-22 lecture hall",
+        "prudhvi block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Prudhvi Block",
+      "roomCode": "C-22",
+      "floorInfo": "2nd Floor • Prudhvi Block",
+      "coords": {
+        "x": 397.2,
+        "y": 189.2
+      }
+    },
+    {
+      "id": "f2-d21",
+      "name": "D-21 ECE STAFF ROOM (2nd Floor, Teja Block)",
+      "teName": "D-21 (2nd Floor, Teja Block)",
+      "aliases": [
+        "d-21",
+        "d21",
+        "d-21 ece staff room",
+        "teja block 2",
+        "ece staff room",
+        "ece staff"
+      ],
+      "category": "staff",
+      "floor": 2,
+      "wing": "Teja Block",
+      "roomCode": "D-21",
+      "floorInfo": "2nd Floor • Teja Block",
+      "coords": {
+        "x": 474.7,
+        "y": 159.9
+      }
+    },
+    {
+      "id": "f2-d22",
+      "name": "D-22 VLSI ROOM (2nd Floor, Teja Block)",
+      "teName": "D-22 (2nd Floor, Teja Block)",
+      "aliases": [
+        "d-22",
+        "d22",
+        "d-22 vlsi room",
+        "teja block 2",
+        "vlsi room",
+        "vlsi lab",
+        "vlsi"
+      ],
+      "category": "lab",
+      "floor": 2,
+      "wing": "Teja Block",
+      "roomCode": "D-22",
+      "floorInfo": "2nd Floor • Teja Block",
+      "coords": {
+        "x": 507.3,
+        "y": 192.4
+      }
+    },
+    {
+      "id": "f2-d23",
+      "name": "D-23 DSP LAB (2nd Floor, Teja Block)",
+      "teName": "D-23 (2nd Floor, Teja Block)",
+      "aliases": [
+        "d-23",
+        "d23",
+        "d-23 dsp lab",
+        "teja block 2",
+        "dsp lab",
+        "dsp"
+      ],
+      "category": "lab",
+      "floor": 2,
+      "wing": "Teja Block",
+      "roomCode": "D-23",
+      "floorInfo": "2nd Floor • Teja Block",
+      "coords": {
+        "x": 539.8,
+        "y": 225
+      }
+    },
+    {
+      "id": "f2-e21a",
+      "name": "E-21(A) GENTS TOILET (2nd Floor, Varun Block)",
+      "teName": "E-21(A) (2nd Floor, Varun Block)",
+      "aliases": [
+        "e-21(a)",
+        "e-21",
+        "e21",
+        "e21a",
+        "e-21 gents toilet",
+        "varun block 2",
+        "e-21a",
+        "gents toilet varun 2nd floor"
+      ],
+      "category": "toilet",
+      "floor": 2,
+      "wing": "Varun Block",
+      "roomCode": "E-21(A)",
+      "floorInfo": "2nd Floor • Varun Block",
+      "coords": {
+        "x": 634.7,
+        "y": 224.6
+      }
+    },
+    {
+      "id": "f2-e21b",
+      "name": "E-21(B) LADIES TOILET (2nd Floor, Varun Block)",
+      "teName": "E-21(B) (2nd Floor, Varun Block)",
+      "aliases": [
+        "e-21(b)",
+        "e-21",
+        "e21",
+        "e21b",
+        "e-21 ladies toilet",
+        "varun block 2",
+        "e-21b",
+        "ladies toilet varun 2nd floor"
+      ],
+      "category": "toilet",
+      "floor": 2,
+      "wing": "Varun Block",
+      "roomCode": "E-21(B)",
+      "floorInfo": "2nd Floor • Varun Block",
+      "coords": {
+        "x": 651.7,
+        "y": 207.7
+      }
+    },
+    {
+      "id": "f2-e22",
+      "name": "E-22 LCS ROOM (2nd Floor, Varun Block)",
+      "teName": "E-22 (2nd Floor, Varun Block)",
+      "aliases": [
+        "e-22",
+        "e22",
+        "e-22 lcs room",
+        "varun block 2",
+        "lcs room",
+        "lcs"
+      ],
+      "category": "lab",
+      "floor": 2,
+      "wing": "Varun Block",
+      "roomCode": "E-22",
+      "floorInfo": "2nd Floor • Varun Block",
+      "coords": {
+        "x": 676.4,
+        "y": 182.9
+      }
+    },
+    {
+      "id": "f2-e23",
+      "name": "E-23 LECTURE HALL (2nd Floor, Varun Block)",
+      "teName": "E-23 (2nd Floor, Varun Block)",
+      "aliases": [
+        "e-23",
+        "e23",
+        "e-23 lecture hall",
+        "varun block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Varun Block",
+      "roomCode": "E-23",
+      "floorInfo": "2nd Floor • Varun Block",
+      "coords": {
+        "x": 708.9,
+        "y": 150.4
+      }
+    },
+    {
+      "id": "f2-e24",
+      "name": "E-24 LECTURE HALL (2nd Floor, Varun Block)",
+      "teName": "E-24 (2nd Floor, Varun Block)",
+      "aliases": [
+        "e-24",
+        "e24",
+        "e-24 lecture hall",
+        "varun block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Varun Block",
+      "roomCode": "E-24",
+      "floorInfo": "2nd Floor • Varun Block",
+      "coords": {
+        "x": 741.5,
+        "y": 117.9
+      }
+    },
+    {
+      "id": "f2-f21",
+      "name": "F-21 MECH STAFF ROOM (2nd Floor, Agni Block)",
+      "teName": "F-21 (2nd Floor, Agni Block)",
+      "aliases": [
+        "f-21",
+        "f21",
+        "f-21 mech staff room",
+        "agni block 2",
+        "mech staff room",
+        "mech staff"
+      ],
+      "category": "staff",
+      "floor": 2,
+      "wing": "Agni Block",
+      "roomCode": "F-21",
+      "floorInfo": "2nd Floor • Agni Block",
+      "coords": {
+        "x": 648.1,
+        "y": 388.8
+      }
+    },
+    {
+      "id": "f2-f22",
+      "name": "F-22 LECTURE HALL (2nd Floor, Agni Block)",
+      "teName": "F-22 (2nd Floor, Agni Block)",
+      "aliases": [
+        "f-22",
+        "f22",
+        "f-22 lecture hall",
+        "agni block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Agni Block",
+      "roomCode": "F-22",
+      "floorInfo": "2nd Floor • Agni Block",
+      "coords": {
+        "x": 689.1,
+        "y": 429.8
+      }
+    },
+    {
+      "id": "f2-f23",
+      "name": "F-23 LECTURE HALL (2nd Floor, Agni Block)",
+      "teName": "F-23 (2nd Floor, Agni Block)",
+      "aliases": [
+        "f-23",
+        "f23",
+        "f-23 lecture hall",
+        "agni block 2"
+      ],
+      "category": "lecture",
+      "floor": 2,
+      "wing": "Agni Block",
+      "roomCode": "F-23",
+      "floorInfo": "2nd Floor • Agni Block",
+      "coords": {
+        "x": 730.2,
+        "y": 470.8
+      }
+    },
+    {
+      "id": "f2-g02",
+      "name": "G-02 LIBRARY (2nd Floor)",
+      "teName": "G-02 (2nd Floor)",
+      "aliases": [
+        "g-02",
+        "g02",
+        "g-02 g-02 library",
+        "g block 2",
+        "library",
+        "central library",
+        "digital library",
+        "staff area",
+        "g2",
+        "లైబ్రరీ"
+      ],
+      "category": "facility",
+      "floor": 2,
+      "wing": "G Block",
+      "roomCode": "G-02",
+      "floorInfo": "2nd Floor • G Block",
+      "coords": {
+        "x": 450,
+        "y": 465
+      }
+    },
+    {
+      "id": "f3-ab",
+      "name": "AB-03 LECTURE HALL (3rd Floor)",
+      "teName": "AB-03 (3rd Floor)",
+      "aliases": [
+        "ab-03",
+        "ab03",
+        "ab-03 ab-03 lecture hall",
+        "ab hub 3",
+        "ab 03"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "AB Hub",
+      "roomCode": "AB-03",
+      "floorInfo": "3rd Floor • West Junction",
+      "coords": {
+        "x": 274,
+        "y": 300
+      }
+    },
+    {
+      "id": "f3-ef",
+      "name": "EF-03 LECTURE HALL (3rd Floor)",
+      "teName": "EF-03 (3rd Floor)",
+      "aliases": [
+        "ef-03",
+        "ef03",
+        "ef-03 ef-03 lecture hall",
+        "ef hub 3",
+        "ef 03"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "EF Hub",
+      "roomCode": "EF-03",
+      "floorInfo": "3rd Floor • East Junction",
+      "coords": {
+        "x": 626,
+        "y": 300
+      }
+    },
+    {
+      "id": "f3-stairs-left",
+      "name": "West Stairs Landing (3rd Floor)",
+      "teName": "వెస్ట్ స్టెయిర్స్ (3rd Floor)",
+      "aliases": [
+        "west stairs 3",
+        "left stairs 3",
+        "landing 3"
+      ],
+      "category": "stairs",
+      "floor": 3,
+      "wing": "Prudhvi/Vayu Landing",
+      "roomCode": "ST-W3",
+      "coords": {
+        "x": 298,
+        "y": 266
+      }
+    },
+    {
+      "id": "f3-lift",
+      "name": "Lift & East Stairs (3rd Floor)",
+      "teName": "లిఫ్ట్ & ఈస్ట్ స్టెయిర్స్ (3rd Floor)",
+      "aliases": [
+        "lift 3",
+        "elevator 3",
+        "east stairs 3",
+        "teja lift 3"
+      ],
+      "category": "lift",
+      "floor": 3,
+      "wing": "Teja/Varun Lift",
+      "roomCode": "LIFT-F3",
+      "coords": {
+        "x": 586,
+        "y": 274
+      }
+    },
+    {
+      "id": "f3-a31",
+      "name": "A-31 LECTURE HALL (3rd Floor, Aakash Block)",
+      "teName": "A-31 (3rd Floor, Aakash Block)",
+      "aliases": [
+        "a-31",
+        "a31",
+        "a-31 lecture hall",
+        "aakash block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Aakash Block",
+      "roomCode": "A-31",
+      "floorInfo": "3rd Floor • Aakash Block",
+      "coords": {
+        "x": 256.1,
+        "y": 384.5
+      }
+    },
+    {
+      "id": "f3-a32",
+      "name": "A-32 LECTURE HALL (3rd Floor, Aakash Block)",
+      "teName": "A-32 (3rd Floor, Aakash Block)",
+      "aliases": [
+        "a-32",
+        "a32",
+        "a-32 lecture hall",
+        "aakash block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Aakash Block",
+      "roomCode": "A-32",
+      "floorInfo": "3rd Floor • Aakash Block",
+      "coords": {
+        "x": 223.6,
+        "y": 417.1
+      }
+    },
+    {
+      "id": "f3-a33",
+      "name": "A-33 LECTURE HALL (3rd Floor, Aakash Block)",
+      "teName": "A-33 (3rd Floor, Aakash Block)",
+      "aliases": [
+        "a-33",
+        "a33",
+        "a-33 lecture hall",
+        "aakash block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Aakash Block",
+      "roomCode": "A-33",
+      "floorInfo": "3rd Floor • Aakash Block",
+      "coords": {
+        "x": 191.1,
+        "y": 449.6
+      }
+    },
+    {
+      "id": "f3-a34",
+      "name": "A-34 LECTURE HALL (3rd Floor, Aakash Block)",
+      "teName": "A-34 (3rd Floor, Aakash Block)",
+      "aliases": [
+        "a-34",
+        "a34",
+        "a-34 lecture hall",
+        "aakash block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Aakash Block",
+      "roomCode": "A-34",
+      "floorInfo": "3rd Floor • Aakash Block",
+      "coords": {
+        "x": 158.5,
+        "y": 482.1
+      }
+    },
+    {
+      "id": "f3-b31",
+      "name": "B-31 ELECTRICAL PROJECTS LAB (3rd Floor, Vayu Block)",
+      "teName": "B-31 (3rd Floor, Vayu Block)",
+      "aliases": [
+        "b-31",
+        "b31",
+        "b-31 electrical projects lab",
+        "vayu block 3",
+        "electrical projects lab",
+        "projects lab"
+      ],
+      "category": "lab",
+      "floor": 3,
+      "wing": "Vayu Block",
+      "roomCode": "B-31",
+      "floorInfo": "3rd Floor • Vayu Block",
+      "coords": {
+        "x": 260.4,
+        "y": 219.7
+      }
+    },
+    {
+      "id": "f3-b32",
+      "name": "B-32 RESEARCH LAB (3rd Floor, Vayu Block)",
+      "teName": "B-32 (3rd Floor, Vayu Block)",
+      "aliases": [
+        "b-32",
+        "b32",
+        "b-32 research lab",
+        "vayu block 3",
+        "research lab"
+      ],
+      "category": "lab",
+      "floor": 3,
+      "wing": "Vayu Block",
+      "roomCode": "B-32",
+      "floorInfo": "3rd Floor • Vayu Block",
+      "coords": {
+        "x": 227.8,
+        "y": 187.2
+      }
+    },
+    {
+      "id": "f3-b33",
+      "name": "B-33 LECTURE HALL (3rd Floor, Vayu Block)",
+      "teName": "B-33 (3rd Floor, Vayu Block)",
+      "aliases": [
+        "b-33",
+        "b33",
+        "b-33 lecture hall",
+        "vayu block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Vayu Block",
+      "roomCode": "B-33",
+      "floorInfo": "3rd Floor • Vayu Block",
+      "coords": {
+        "x": 195.3,
+        "y": 154.6
+      }
+    },
+    {
+      "id": "f3-b34",
+      "name": "B-34 IQAC OFFICE (3rd Floor, Vayu Block)",
+      "teName": "B-34 (3rd Floor, Vayu Block)",
+      "aliases": [
+        "b-34",
+        "b34",
+        "b-34 iqac office",
+        "vayu block 3",
+        "iqac",
+        "iqac office"
+      ],
+      "category": "staff",
+      "floor": 3,
+      "wing": "Vayu Block",
+      "roomCode": "B-34",
+      "floorInfo": "3rd Floor • Vayu Block",
+      "coords": {
+        "x": 162.8,
+        "y": 122.1
+      }
+    },
+    {
+      "id": "f3-c31",
+      "name": "C-31 EEE STAFF ROOM (3rd Floor, Prudhvi Block)",
+      "teName": "C-31 (3rd Floor, Prudhvi Block)",
+      "aliases": [
+        "c-31",
+        "c31",
+        "c-31 eee staff room",
+        "prudhvi block 3",
+        "eee staff room 3rd floor"
+      ],
+      "category": "staff",
+      "floor": 3,
+      "wing": "Prudhvi Block",
+      "roomCode": "C-31",
+      "floorInfo": "3rd Floor • Prudhvi Block",
+      "coords": {
+        "x": 356.2,
+        "y": 230.2
+      }
+    },
+    {
+      "id": "f3-c32",
+      "name": "C-32 POWER SYSTEM LAB (3rd Floor, Prudhvi Block)",
+      "teName": "C-32 (3rd Floor, Prudhvi Block)",
+      "aliases": [
+        "c-32",
+        "c32",
+        "c-32 power system lab",
+        "prudhvi block 3",
+        "power system lab",
+        "power systems lab"
+      ],
+      "category": "lab",
+      "floor": 3,
+      "wing": "Prudhvi Block",
+      "roomCode": "C-32",
+      "floorInfo": "3rd Floor • Prudhvi Block",
+      "coords": {
+        "x": 397.2,
+        "y": 189.2
+      }
+    },
+    {
+      "id": "f3-d31",
+      "name": "D-31 ECE STAFF ROOM (3rd Floor, Teja Block)",
+      "teName": "D-31 (3rd Floor, Teja Block)",
+      "aliases": [
+        "d-31",
+        "d31",
+        "d-31 ece staff room",
+        "teja block 3",
+        "ece staff room 3rd floor"
+      ],
+      "category": "staff",
+      "floor": 3,
+      "wing": "Teja Block",
+      "roomCode": "D-31",
+      "floorInfo": "3rd Floor • Teja Block",
+      "coords": {
+        "x": 470.9,
+        "y": 156
+      }
+    },
+    {
+      "id": "f3-d32",
+      "name": "D-32 DIGITAL COMMUNICATION LAB (3rd Floor, Teja Block)",
+      "teName": "D-32 (3rd Floor, Teja Block)",
+      "aliases": [
+        "d-32",
+        "d32",
+        "d-32 digital communication lab",
+        "teja block 3",
+        "digital communication lab",
+        "dc lab"
+      ],
+      "category": "lab",
+      "floor": 3,
+      "wing": "Teja Block",
+      "roomCode": "D-32",
+      "floorInfo": "3rd Floor • Teja Block",
+      "coords": {
+        "x": 495.6,
+        "y": 180.8
+      }
+    },
+    {
+      "id": "f3-d33",
+      "name": "D-33 IC/PDC LAB (3rd Floor, Teja Block)",
+      "teName": "D-33 (3rd Floor, Teja Block)",
+      "aliases": [
+        "d-33",
+        "d33",
+        "d-33 ic/pdc lab",
+        "teja block 3",
+        "ic lab",
+        "pdc lab",
+        "ic/pdc lab"
+      ],
+      "category": "lab",
+      "floor": 3,
+      "wing": "Teja Block",
+      "roomCode": "D-33",
+      "floorInfo": "3rd Floor • Teja Block",
+      "coords": {
+        "x": 520.4,
+        "y": 205.5
+      }
+    },
+    {
+      "id": "f3-d34",
+      "name": "D-34 EDC/ECA LAB (3rd Floor, Teja Block)",
+      "teName": "D-34 (3rd Floor, Teja Block)",
+      "aliases": [
+        "d-34",
+        "d34",
+        "d-34 edc/eca lab",
+        "teja block 3",
+        "edc lab",
+        "eca lab",
+        "edc/eca lab"
+      ],
+      "category": "lab",
+      "floor": 3,
+      "wing": "Teja Block",
+      "roomCode": "D-34",
+      "floorInfo": "3rd Floor • Teja Block",
+      "coords": {
+        "x": 545.1,
+        "y": 230.3
+      }
+    },
+    {
+      "id": "f3-e31",
+      "name": "E-31 LECTURE HALL (3rd Floor, Varun Block)",
+      "teName": "E-31 (3rd Floor, Varun Block)",
+      "aliases": [
+        "e-31",
+        "e31",
+        "e-31 lecture hall",
+        "varun block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Varun Block",
+      "roomCode": "E-31",
+      "floorInfo": "3rd Floor • Varun Block",
+      "coords": {
+        "x": 642.5,
+        "y": 216.9
+      }
+    },
+    {
+      "id": "f3-e32",
+      "name": "E-32 LECTURE HALL (3rd Floor, Varun Block)",
+      "teName": "E-32 (3rd Floor, Varun Block)",
+      "aliases": [
+        "e-32",
+        "e32",
+        "e-32 lecture hall",
+        "varun block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Varun Block",
+      "roomCode": "E-32",
+      "floorInfo": "3rd Floor • Varun Block",
+      "coords": {
+        "x": 675,
+        "y": 184.3
+      }
+    },
+    {
+      "id": "f3-e33",
+      "name": "E-33 LECTURE HALL (3rd Floor, Varun Block)",
+      "teName": "E-33 (3rd Floor, Varun Block)",
+      "aliases": [
+        "e-33",
+        "e33",
+        "e-33 lecture hall",
+        "varun block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Varun Block",
+      "roomCode": "E-33",
+      "floorInfo": "3rd Floor • Varun Block",
+      "coords": {
+        "x": 707.5,
+        "y": 151.8
+      }
+    },
+    {
+      "id": "f3-e34",
+      "name": "E-34 CIVIL STAFF ROOM (3rd Floor, Varun Block)",
+      "teName": "E-34 (3rd Floor, Varun Block)",
+      "aliases": [
+        "e-34",
+        "e34",
+        "e-34 civil staff room",
+        "varun block 3",
+        "civil staff room",
+        "civil staff"
+      ],
+      "category": "staff",
+      "floor": 3,
+      "wing": "Varun Block",
+      "roomCode": "E-34",
+      "floorInfo": "3rd Floor • Varun Block",
+      "coords": {
+        "x": 740.1,
+        "y": 119.3
+      }
+    },
+    {
+      "id": "f3-f31",
+      "name": "F-31 MECH STAFF ROOM (3rd Floor, Agni Block)",
+      "teName": "F-31 (3rd Floor, Agni Block)",
+      "aliases": [
+        "f-31",
+        "f31",
+        "f-31 mech staff room",
+        "agni block 3",
+        "mech staff room 3rd floor"
+      ],
+      "category": "staff",
+      "floor": 3,
+      "wing": "Agni Block",
+      "roomCode": "F-31",
+      "floorInfo": "3rd Floor • Agni Block",
+      "coords": {
+        "x": 643.9,
+        "y": 384.5
+      }
+    },
+    {
+      "id": "f3-f32",
+      "name": "F-32 LECTURE HALL (3rd Floor, Agni Block)",
+      "teName": "F-32 (3rd Floor, Agni Block)",
+      "aliases": [
+        "f-32",
+        "f32",
+        "f-32 lecture hall",
+        "agni block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Agni Block",
+      "roomCode": "F-32",
+      "floorInfo": "3rd Floor • Agni Block",
+      "coords": {
+        "x": 676.4,
+        "y": 417.1
+      }
+    },
+    {
+      "id": "f3-f33",
+      "name": "F-33 LECTURE HALL (3rd Floor, Agni Block)",
+      "teName": "F-33 (3rd Floor, Agni Block)",
+      "aliases": [
+        "f-33",
+        "f33",
+        "f-33 lecture hall",
+        "agni block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Agni Block",
+      "roomCode": "F-33",
+      "floorInfo": "3rd Floor • Agni Block",
+      "coords": {
+        "x": 708.9,
+        "y": 449.6
+      }
+    },
+    {
+      "id": "f3-f34",
+      "name": "F-34 LECTURE HALL (3rd Floor, Agni Block)",
+      "teName": "F-34 (3rd Floor, Agni Block)",
+      "aliases": [
+        "f-34",
+        "f34",
+        "f-34 lecture hall",
+        "agni block 3"
+      ],
+      "category": "lecture",
+      "floor": 3,
+      "wing": "Agni Block",
+      "roomCode": "F-34",
+      "floorInfo": "3rd Floor • Agni Block",
+      "coords": {
+        "x": 741.5,
+        "y": 482.1
+      }
+    },
+    {
+      "id": "f3-g03",
+      "name": "G-03 ARYABATTA CENTER FOR COMPUTING (3rd Floor)",
+      "teName": "G-03 (3rd Floor)",
+      "aliases": [
+        "g-03",
+        "g03",
+        "g-03 g-03 aryabatta center for computing",
+        "g block 3",
+        "g3",
+        "aryabatta",
+        "aryabatta center",
+        "aryabatta computing",
+        "mark zuckerberg",
+        "edgar f codd",
+        "edgar codd",
+        "tim berners lee",
+        "tim berners-lee",
+        "larry page",
+        "dennis ritchie",
+        "james gosling",
+        "r&d cell",
+        "central information system"
+      ],
+      "category": "center",
+      "floor": 3,
+      "wing": "G Block",
+      "roomCode": "G-03",
+      "floorInfo": "3rd Floor • G Block",
+      "coords": {
+        "x": 450,
+        "y": 465
+      }
+    },
+    {
+      "id": "f4-ab",
+      "name": "AB-04 COMPUTER PROGRAMMING HALL (4th Floor)",
+      "teName": "AB-04 (4th Floor)",
+      "aliases": [
+        "ab-04",
+        "ab04",
+        "ab-04 ab-04 computer programming hall",
+        "ab hub 4",
+        "ab 04",
+        "computer programming hall",
+        "cp hall"
+      ],
+      "category": "lab",
+      "floor": 4,
+      "wing": "AB Hub",
+      "roomCode": "AB-04",
+      "floorInfo": "4th Floor • West Junction",
+      "coords": {
+        "x": 274,
+        "y": 300
+      }
+    },
+    {
+      "id": "f4-ef",
+      "name": "EF-04 DRAWING HALL (4th Floor)",
+      "teName": "EF-04 (4th Floor)",
+      "aliases": [
+        "ef-04",
+        "ef04",
+        "ef-04 ef-04 drawing hall",
+        "ef hub 4",
+        "ef 04",
+        "drawing hall"
+      ],
+      "category": "lab",
+      "floor": 4,
+      "wing": "EF Hub",
+      "roomCode": "EF-04",
+      "floorInfo": "4th Floor • East Junction",
+      "coords": {
+        "x": 626,
+        "y": 300
+      }
+    },
+    {
+      "id": "f4-stairs-left",
+      "name": "West Stairs Landing (4th Floor)",
+      "teName": "వెస్ట్ స్టెయిర్స్ (4th Floor)",
+      "aliases": [
+        "west stairs 4",
+        "left stairs 4",
+        "landing 4"
+      ],
+      "category": "stairs",
+      "floor": 4,
+      "wing": "Prudhvi/Vayu Landing",
+      "roomCode": "ST-W4",
+      "coords": {
+        "x": 298,
+        "y": 266
+      }
+    },
+    {
+      "id": "f4-lift",
+      "name": "Lift & East Stairs (4th Floor)",
+      "teName": "లిఫ్ట్ & ఈస్ట్ స్టెయిర్స్ (4th Floor)",
+      "aliases": [
+        "lift 4",
+        "elevator 4",
+        "east stairs 4",
+        "teja lift 4"
+      ],
+      "category": "lift",
+      "floor": 4,
+      "wing": "Teja/Varun Lift",
+      "roomCode": "LIFT-F4",
+      "coords": {
+        "x": 586,
+        "y": 274
+      }
+    },
+    {
+      "id": "f4-a41",
+      "name": "A-41 IT STAFF ROOM (4th Floor, Aakash Block)",
+      "teName": "A-41 (4th Floor, Aakash Block)",
+      "aliases": [
+        "a-41",
+        "a41",
+        "a-41 it staff room",
+        "aakash block 4",
+        "it staff room",
+        "it staff"
+      ],
+      "category": "staff",
+      "floor": 4,
+      "wing": "Aakash Block",
+      "roomCode": "A-41",
+      "floorInfo": "4th Floor • Aakash Block",
+      "coords": {
+        "x": 256.1,
+        "y": 384.5
+      }
+    },
+    {
+      "id": "f4-a42",
+      "name": "A-42 LECTURE HALL (4th Floor, Aakash Block)",
+      "teName": "A-42 (4th Floor, Aakash Block)",
+      "aliases": [
+        "a-42",
+        "a42",
+        "a-42 lecture hall",
+        "aakash block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Aakash Block",
+      "roomCode": "A-42",
+      "floorInfo": "4th Floor • Aakash Block",
+      "coords": {
+        "x": 223.6,
+        "y": 417.1
+      }
+    },
+    {
+      "id": "f4-a43e43",
+      "name": "A-43 (E-43) LECTURE HALL (4th Floor, Aakash Block)",
+      "teName": "A-43 (E-43) (4th Floor, Aakash Block)",
+      "aliases": [
+        "a-43 (e-43)",
+        "a-43",
+        "a43",
+        "a43e43",
+        "a-43 lecture hall",
+        "aakash block 4",
+        "e-43 aakash"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Aakash Block",
+      "roomCode": "A-43 (E-43)",
+      "floorInfo": "4th Floor • Aakash Block",
+      "coords": {
+        "x": 191.1,
+        "y": 449.6
+      }
+    },
+    {
+      "id": "f4-a44e44",
+      "name": "A-44 (E-44) LECTURE HALL (4th Floor, Aakash Block)",
+      "teName": "A-44 (E-44) (4th Floor, Aakash Block)",
+      "aliases": [
+        "a-44 (e-44)",
+        "a-44",
+        "a44",
+        "a44e44",
+        "a-44 lecture hall",
+        "aakash block 4",
+        "e-44 aakash"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Aakash Block",
+      "roomCode": "A-44 (E-44)",
+      "floorInfo": "4th Floor • Aakash Block",
+      "coords": {
+        "x": 158.5,
+        "y": 482.1
+      }
+    },
+    {
+      "id": "f4-b41a",
+      "name": "B-41(A) GENTS TOILETS (4th Floor, Vayu Block)",
+      "teName": "B-41(A) (4th Floor, Vayu Block)",
+      "aliases": [
+        "b-41(a)",
+        "b-41",
+        "b41",
+        "b41a",
+        "b-41 gents toilets",
+        "vayu block 4",
+        "b-41a",
+        "gents toilet 4th floor"
+      ],
+      "category": "toilet",
+      "floor": 4,
+      "wing": "Vayu Block",
+      "roomCode": "B-41(A)",
+      "floorInfo": "4th Floor • Vayu Block",
+      "coords": {
+        "x": 268.1,
+        "y": 227.5
+      }
+    },
+    {
+      "id": "f4-b41b",
+      "name": "B-41(B) LADIES TOILETS (4th Floor, Vayu Block)",
+      "teName": "B-41(B) (4th Floor, Vayu Block)",
+      "aliases": [
+        "b-41(b)",
+        "b-41",
+        "b41",
+        "b41b",
+        "b-41 ladies toilets",
+        "vayu block 4",
+        "b-41b",
+        "ladies toilet 4th floor"
+      ],
+      "category": "toilet",
+      "floor": 4,
+      "wing": "Vayu Block",
+      "roomCode": "B-41(B)",
+      "floorInfo": "4th Floor • Vayu Block",
+      "coords": {
+        "x": 251.2,
+        "y": 210.5
+      }
+    },
+    {
+      "id": "f4-b42",
+      "name": "B-42 LECTURE HALL (4th Floor, Vayu Block)",
+      "teName": "B-42 (4th Floor, Vayu Block)",
+      "aliases": [
+        "b-42",
+        "b42",
+        "b-42 lecture hall",
+        "vayu block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Vayu Block",
+      "roomCode": "B-42",
+      "floorInfo": "4th Floor • Vayu Block",
+      "coords": {
+        "x": 226.4,
+        "y": 185.8
+      }
+    },
+    {
+      "id": "f4-b43",
+      "name": "B-43 LECTURE HALL (4th Floor, Vayu Block)",
+      "teName": "B-43 (4th Floor, Vayu Block)",
+      "aliases": [
+        "b-43",
+        "b43",
+        "b-43 lecture hall",
+        "vayu block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Vayu Block",
+      "roomCode": "B-43",
+      "floorInfo": "4th Floor • Vayu Block",
+      "coords": {
+        "x": 193.9,
+        "y": 153.2
+      }
+    },
+    {
+      "id": "f4-b44",
+      "name": "B-44 LECTURE HALL (4th Floor, Vayu Block)",
+      "teName": "B-44 (4th Floor, Vayu Block)",
+      "aliases": [
+        "b-44",
+        "b44",
+        "b-44 lecture hall",
+        "vayu block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Vayu Block",
+      "roomCode": "B-44",
+      "floorInfo": "4th Floor • Vayu Block",
+      "coords": {
+        "x": 161.4,
+        "y": 120.7
+      }
+    },
+    {
+      "id": "f4-c41",
+      "name": "C-41 ELECTRICAL CIRCUITS LAB (4th Floor, Prudhvi Block)",
+      "teName": "C-41 (4th Floor, Prudhvi Block)",
+      "aliases": [
+        "c-41",
+        "c41",
+        "c-41 electrical circuits lab",
+        "prudhvi block 4",
+        "electrical circuits lab",
+        "circuits lab"
+      ],
+      "category": "lab",
+      "floor": 4,
+      "wing": "Prudhvi Block",
+      "roomCode": "C-41",
+      "floorInfo": "4th Floor • Prudhvi Block",
+      "coords": {
+        "x": 351.2,
+        "y": 235.1
+      }
+    },
+    {
+      "id": "f4-c42",
+      "name": "C-42 ELECTRICAL MEASUREMENTS LAB (4th Floor, Prudhvi Block)",
+      "teName": "C-42 (4th Floor, Prudhvi Block)",
+      "aliases": [
+        "c-42",
+        "c42",
+        "c-42 electrical measurements lab",
+        "prudhvi block 4",
+        "electrical measurements lab",
+        "measurements lab"
+      ],
+      "category": "lab",
+      "floor": 4,
+      "wing": "Prudhvi Block",
+      "roomCode": "C-42",
+      "floorInfo": "4th Floor • Prudhvi Block",
+      "coords": {
+        "x": 382.3,
+        "y": 204
+      }
+    },
+    {
+      "id": "f4-c43",
+      "name": "C-43 CONTROL SYSTEMS LAB (4th Floor, Prudhvi Block)",
+      "teName": "C-43 (4th Floor, Prudhvi Block)",
+      "aliases": [
+        "c-43",
+        "c43",
+        "c-43 control systems lab",
+        "prudhvi block 4",
+        "control systems lab",
+        "control systems"
+      ],
+      "category": "lab",
+      "floor": 4,
+      "wing": "Prudhvi Block",
+      "roomCode": "C-43",
+      "floorInfo": "4th Floor • Prudhvi Block",
+      "coords": {
+        "x": 413.4,
+        "y": 172.9
+      }
+    },
+    {
+      "id": "f4-d41",
+      "name": "D-41 LECTURE HALL (4th Floor, Teja Block)",
+      "teName": "D-41 (4th Floor, Teja Block)",
+      "aliases": [
+        "d-41",
+        "d41",
+        "d-41 lecture hall",
+        "teja block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Teja Block",
+      "roomCode": "D-41",
+      "floorInfo": "4th Floor • Teja Block",
+      "coords": {
+        "x": 470.9,
+        "y": 156
+      }
+    },
+    {
+      "id": "f4-d42",
+      "name": "D-42 LECTURE HALL (4th Floor, Teja Block)",
+      "teName": "D-42 (4th Floor, Teja Block)",
+      "aliases": [
+        "d-42",
+        "d42",
+        "d-42 lecture hall",
+        "teja block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Teja Block",
+      "roomCode": "D-42",
+      "floorInfo": "4th Floor • Teja Block",
+      "coords": {
+        "x": 495.6,
+        "y": 180.8
+      }
+    },
+    {
+      "id": "f4-d43",
+      "name": "D-43 LECTURE HALL (4th Floor, Teja Block)",
+      "teName": "D-43 (4th Floor, Teja Block)",
+      "aliases": [
+        "d-43",
+        "d43",
+        "d-43 lecture hall",
+        "teja block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Teja Block",
+      "roomCode": "D-43",
+      "floorInfo": "4th Floor • Teja Block",
+      "coords": {
+        "x": 520.4,
+        "y": 205.5
+      }
+    },
+    {
+      "id": "f4-d44",
+      "name": "D-44 LECTURE HALL (4th Floor, Teja Block)",
+      "teName": "D-44 (4th Floor, Teja Block)",
+      "aliases": [
+        "d-44",
+        "d44",
+        "d-44 lecture hall",
+        "teja block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Teja Block",
+      "roomCode": "D-44",
+      "floorInfo": "4th Floor • Teja Block",
+      "coords": {
+        "x": 545.1,
+        "y": 230.3
+      }
+    },
+    {
+      "id": "f4-e41a",
+      "name": "E-41(A) GENTS TOILET (4th Floor, Varun Block)",
+      "teName": "E-41(A) (4th Floor, Varun Block)",
+      "aliases": [
+        "e-41(a)",
+        "e-41",
+        "e41",
+        "e41a",
+        "e-41 gents toilet",
+        "varun block 4",
+        "e-41a",
+        "gents toilet varun 4th floor"
+      ],
+      "category": "toilet",
+      "floor": 4,
+      "wing": "Varun Block",
+      "roomCode": "E-41(A)",
+      "floorInfo": "4th Floor • Varun Block",
+      "coords": {
+        "x": 634.7,
+        "y": 224.6
+      }
+    },
+    {
+      "id": "f4-e41b",
+      "name": "E-41(B) LADIES TOILET (4th Floor, Varun Block)",
+      "teName": "E-41(B) (4th Floor, Varun Block)",
+      "aliases": [
+        "e-41(b)",
+        "e-41",
+        "e41",
+        "e41b",
+        "e-41 ladies toilet",
+        "varun block 4",
+        "e-41b",
+        "ladies toilet varun 4th floor"
+      ],
+      "category": "toilet",
+      "floor": 4,
+      "wing": "Varun Block",
+      "roomCode": "E-41(B)",
+      "floorInfo": "4th Floor • Varun Block",
+      "coords": {
+        "x": 651.7,
+        "y": 207.7
+      }
+    },
+    {
+      "id": "f4-e42",
+      "name": "E-42 LECTURE HALL (4th Floor, Varun Block)",
+      "teName": "E-42 (4th Floor, Varun Block)",
+      "aliases": [
+        "e-42",
+        "e42",
+        "e-42 lecture hall",
+        "varun block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Varun Block",
+      "roomCode": "E-42",
+      "floorInfo": "4th Floor • Varun Block",
+      "coords": {
+        "x": 676.4,
+        "y": 182.9
+      }
+    },
+    {
+      "id": "f4-e43",
+      "name": "E-43 LECTURE HALL (4th Floor, Varun Block)",
+      "teName": "E-43 (4th Floor, Varun Block)",
+      "aliases": [
+        "e-43",
+        "e43",
+        "e-43 lecture hall",
+        "varun block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Varun Block",
+      "roomCode": "E-43",
+      "floorInfo": "4th Floor • Varun Block",
+      "coords": {
+        "x": 708.9,
+        "y": 150.4
+      }
+    },
+    {
+      "id": "f4-e44",
+      "name": "E-44 CIVIL STAFF ROOM-2 (4th Floor, Varun Block)",
+      "teName": "E-44 (4th Floor, Varun Block)",
+      "aliases": [
+        "e-44",
+        "e44",
+        "e-44 civil staff room-2",
+        "varun block 4",
+        "civil staff room 2",
+        "civil staff 2"
+      ],
+      "category": "staff",
+      "floor": 4,
+      "wing": "Varun Block",
+      "roomCode": "E-44",
+      "floorInfo": "4th Floor • Varun Block",
+      "coords": {
+        "x": 741.5,
+        "y": 117.9
+      }
+    },
+    {
+      "id": "f4-f41",
+      "name": "F-41 LECTURE HALL (4th Floor, Agni Block)",
+      "teName": "F-41 (4th Floor, Agni Block)",
+      "aliases": [
+        "f-41",
+        "f41",
+        "f-41 lecture hall",
+        "agni block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Agni Block",
+      "roomCode": "F-41",
+      "floorInfo": "4th Floor • Agni Block",
+      "coords": {
+        "x": 643.9,
+        "y": 384.5
+      }
+    },
+    {
+      "id": "f4-f42",
+      "name": "F-42 LECTURE HALL (4th Floor, Agni Block)",
+      "teName": "F-42 (4th Floor, Agni Block)",
+      "aliases": [
+        "f-42",
+        "f42",
+        "f-42 lecture hall",
+        "agni block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Agni Block",
+      "roomCode": "F-42",
+      "floorInfo": "4th Floor • Agni Block",
+      "coords": {
+        "x": 676.4,
+        "y": 417.1
+      }
+    },
+    {
+      "id": "f4-f43",
+      "name": "F-43 LECTURE HALL (4th Floor, Agni Block)",
+      "teName": "F-43 (4th Floor, Agni Block)",
+      "aliases": [
+        "f-43",
+        "f43",
+        "f-43 lecture hall",
+        "agni block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Agni Block",
+      "roomCode": "F-43",
+      "floorInfo": "4th Floor • Agni Block",
+      "coords": {
+        "x": 708.9,
+        "y": 449.6
+      }
+    },
+    {
+      "id": "f4-f44",
+      "name": "F-44 LECTURE HALL (4th Floor, Agni Block)",
+      "teName": "F-44 (4th Floor, Agni Block)",
+      "aliases": [
+        "f-44",
+        "f44",
+        "f-44 lecture hall",
+        "agni block 4"
+      ],
+      "category": "lecture",
+      "floor": 4,
+      "wing": "Agni Block",
+      "roomCode": "F-44",
+      "floorInfo": "4th Floor • Agni Block",
+      "coords": {
+        "x": 741.5,
+        "y": 482.1
+      }
+    },
+    {
+      "id": "f4-g04",
+      "name": "G-04 ABDUL KALAM CENTER FOR NATIONAL BUILDING (4th Floor)",
+      "teName": "G-04 (4th Floor)",
+      "aliases": [
+        "g-04",
+        "g04",
+        "g-04 g-04 abdul kalam center for national building",
+        "g block 4",
+        "g4",
+        "abdul kalam",
+        "abdul kalam center",
+        "board room",
+        "meeting hall",
+        "cabin",
+        "cabins"
+      ],
+      "category": "center",
+      "floor": 4,
+      "wing": "G Block",
+      "roomCode": "G-04",
+      "floorInfo": "4th Floor • G Block",
+      "coords": {
+        "x": 450,
+        "y": 465
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "f2-a21",
+      "to": "f2-a22",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-21 to A-22.",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-21 నుండి A-22 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-22 to A-21.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-22 నుండి A-21 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-a22",
+      "to": "f2-a23",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-22 to A-23.",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-22 నుండి A-23 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-23 to A-22.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-23 నుండి A-22 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-a23",
+      "to": "f2-a24",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-23 to A-24.",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-23 నుండి A-24 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-24 to A-23.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-24 నుండి A-23 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-b21a",
+      "to": "f2-b21b",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-21(A) to B-21(B).",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-21(A) నుండి B-21(B) వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-21(B) to B-21(A).",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-21(B) నుండి B-21(A) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-b21b",
+      "to": "f2-b22",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-21(B) to B-22.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-21(B) నుండి B-22 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-22 to B-21(B).",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-22 నుండి B-21(B) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-b22",
+      "to": "f2-b23",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-22 to B-23.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-22 నుండి B-23 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-23 to B-22.",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-23 నుండి B-22 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-b23",
+      "to": "f2-b24",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-23 to B-24.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-23 నుండి B-24 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-24 to B-23.",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-24 నుండి B-23 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-c21",
+      "to": "f2-c22",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Prudhvi Block corridor from C-21 to C-22.",
+      "instructionTe": "Prudhvi Block కారిడార్‌లో C-21 నుండి C-22 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Prudhvi Block corridor from C-22 to C-21.",
+      "reverseInstructionTe": "Prudhvi Block కారిడార్‌లో C-22 నుండి C-21 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-d21",
+      "to": "f2-d22",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-21 to D-22.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-21 నుండి D-22 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-22 to D-21.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-22 నుండి D-21 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-d22",
+      "to": "f2-d23",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-22 to D-23.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-22 నుండి D-23 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-23 to D-22.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-23 నుండి D-22 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-e21a",
+      "to": "f2-e21b",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-21(A) to E-21(B).",
+      "instructionTe": "Varun Block కారిడార్‌లో E-21(A) నుండి E-21(B) వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-21(B) to E-21(A).",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-21(B) నుండి E-21(A) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-e21b",
+      "to": "f2-e22",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-21(B) to E-22.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-21(B) నుండి E-22 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-22 to E-21(B).",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-22 నుండి E-21(B) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-e22",
+      "to": "f2-e23",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-22 to E-23.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-22 నుండి E-23 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-23 to E-22.",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-23 నుండి E-22 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-e23",
+      "to": "f2-e24",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-23 to E-24.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-23 నుండి E-24 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-24 to E-23.",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-24 నుండి E-23 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-f21",
+      "to": "f2-f22",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-21 to F-22.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-21 నుండి F-22 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-22 to F-21.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-22 నుండి F-21 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-f22",
+      "to": "f2-f23",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-22 to F-23.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-22 నుండి F-23 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-23 to F-22.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-23 నుండి F-22 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-ab",
+      "to": "f2-a21",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From AB-02 junction, turn into Aakash Block 3.66m corridor to reach A-21.",
+      "instructionTe": "AB-02 నుండి Aakash Block కారిడార్‌లోకి తిరిగి A-21 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk down Aakash Block corridor from A-21 back to AB-02.",
+      "reverseInstructionTe": "A-21 నుండి Aakash Block కారిడార్‌ ద్వారా AB-02 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f2-ab",
+      "to": "f2-b21a",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From AB-02, enter Vayu Block corridor toward B-21(A).",
+      "instructionTe": "AB-02 నుండి Vayu Block కారిడార్‌లో B-21(A) వైపు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk down Vayu Block corridor from B-21(A) back to AB-02.",
+      "reverseInstructionTe": "B-21(A) నుండి Vayu Block కారిడార్‌లో AB-02 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f2-ab",
+      "to": "f2-stairs-left",
+      "distanceMeters": 15,
+      "walkSeconds": 12,
+      "instructionEn": "Walk from AB-02 to the West Stairs landing.",
+      "instructionTe": "AB-02 నుండి West Stairs దగ్గరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Exit the West Stairs into AB-02 junction.",
+      "reverseInstructionTe": "West Stairs నుండి AB-02 జంక్షన్‌లోకి రండి."
+    },
+    {
+      "from": "f2-stairs-left",
+      "to": "f2-c21",
+      "distanceMeters": 16,
+      "walkSeconds": 14,
+      "instructionEn": "Walk northeast from West Stairs along Prudhvi Block corridor to C-21.",
+      "instructionTe": "West Stairs నుండి Prudhvi Block కారిడార్‌లో C-21 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk southwest along Prudhvi Block corridor from C-21 to West Stairs.",
+      "reverseInstructionTe": "C-21 నుండి Prudhvi Block కారిడార్‌లో West Stairs కి రండి."
+    },
+    {
+      "from": "f2-c22",
+      "to": "f2-d21",
+      "distanceMeters": 25,
+      "walkSeconds": 20,
+      "instructionEn": "Turn right around the north courtyard corner past Open-to-Sky from C-22 into Teja Block (D-21).",
+      "instructionTe": "C-22 వద్ద కుడివైపు తిరిగి Teja Block లోని D-21 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Turn left around the north courtyard corner from D-21 into Prudhvi Block (C-22).",
+      "reverseInstructionTe": "D-21 నుండి ఎడమవైపు తిరిగి Prudhvi Block లోని C-22 కి వెళ్ళండి."
+    },
+    {
+      "from": "f2-d23",
+      "to": "f2-lift",
+      "distanceMeters": 14,
+      "walkSeconds": 12,
+      "instructionEn": "Continue past D-23 to the Lift & East Stairs.",
+      "instructionTe": "D-23 దాటి Lift & East Stairs దగ్గరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk from the Lift into Teja Block corridor toward D-23.",
+      "reverseInstructionTe": "Lift నుండి Teja Block కారిడార్‌లోకి D-23 వైపు వెళ్ళండి."
+    },
+    {
+      "from": "f2-lift",
+      "to": "f2-ef",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "Walk past Open-to-Sky from the Lift into EF-02 junction.",
+      "instructionTe": "Lift నుండి Open-to-Sky దాటి EF-02 జంక్షన్‌లోకి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk from EF-02 toward the Lift & Teja Block.",
+      "reverseInstructionTe": "EF-02 నుండి Lift & Teja Block వైపు వెళ్ళండి."
+    },
+    {
+      "from": "f2-ef",
+      "to": "f2-e21a",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From EF-02, walk northeast into Varun Block corridor to E-21(A).",
+      "instructionTe": "EF-02 నుండి Varun Block కారిడార్‌లో E-21(A) కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk southwest along Varun Block corridor from E-21(A) to EF-02.",
+      "reverseInstructionTe": "E-21(A) నుండి Varun Block కారిడార్‌లో EF-02 కి రండి."
+    },
+    {
+      "from": "f2-ef",
+      "to": "f2-f21",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From EF-02, walk southeast into Agni Block corridor to F-21.",
+      "instructionTe": "EF-02 నుండి Agni Block కారిడార్‌లో F-21 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk northwest along Agni Block corridor from F-21 to EF-02.",
+      "reverseInstructionTe": "F-21 నుండి Agni Block కారిడార్‌లో EF-02 కి రండి."
+    },
+    {
+      "from": "f2-ab",
+      "to": "f2-g02",
+      "distanceMeters": 38,
+      "walkSeconds": 30,
+      "instructionEn": "From AB-02, take the south courtyard walkway past Open-to-Sky to G-02 LIBRARY.",
+      "instructionTe": "AB-02 నుండి దక్షిణ కారిడార్‌లో వెళితే G-02 వస్తుంది.",
+      "reverseInstructionEn": "Exit G-02 on the west side past Open-to-Sky to AB-02.",
+      "reverseInstructionTe": "G-02 పడమర దారి నుండి AB-02 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f2-ef",
+      "to": "f2-g02",
+      "distanceMeters": 38,
+      "walkSeconds": 30,
+      "instructionEn": "From EF-02, take the south courtyard walkway past Open-to-Sky to G-02 LIBRARY.",
+      "instructionTe": "EF-02 నుండి దక్షిణ కారిడార్‌లో వెళితే G-02 వస్తుంది.",
+      "reverseInstructionEn": "Exit G-02 on the east side past Open-to-Sky to EF-02.",
+      "reverseInstructionTe": "G-02 తూర్పు దారి నుండి EF-02 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f3-a31",
+      "to": "f3-a32",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-31 to A-32.",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-31 నుండి A-32 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-32 to A-31.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-32 నుండి A-31 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-a32",
+      "to": "f3-a33",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-32 to A-33.",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-32 నుండి A-33 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-33 to A-32.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-33 నుండి A-32 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-a33",
+      "to": "f3-a34",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-33 to A-34.",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-33 నుండి A-34 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-34 to A-33.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-34 నుండి A-33 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-b31",
+      "to": "f3-b32",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-31 to B-32.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-31 నుండి B-32 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-32 to B-31.",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-32 నుండి B-31 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-b32",
+      "to": "f3-b33",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-32 to B-33.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-32 నుండి B-33 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-33 to B-32.",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-33 నుండి B-32 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-b33",
+      "to": "f3-b34",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-33 to B-34.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-33 నుండి B-34 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-34 to B-33.",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-34 నుండి B-33 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-c31",
+      "to": "f3-c32",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Prudhvi Block corridor from C-31 to C-32.",
+      "instructionTe": "Prudhvi Block కారిడార్‌లో C-31 నుండి C-32 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Prudhvi Block corridor from C-32 to C-31.",
+      "reverseInstructionTe": "Prudhvi Block కారిడార్‌లో C-32 నుండి C-31 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-d31",
+      "to": "f3-d32",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-31 to D-32.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-31 నుండి D-32 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-32 to D-31.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-32 నుండి D-31 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-d32",
+      "to": "f3-d33",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-32 to D-33.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-32 నుండి D-33 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-33 to D-32.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-33 నుండి D-32 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-d33",
+      "to": "f3-d34",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-33 to D-34.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-33 నుండి D-34 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-34 to D-33.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-34 నుండి D-33 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-e31",
+      "to": "f3-e32",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-31 to E-32.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-31 నుండి E-32 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-32 to E-31.",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-32 నుండి E-31 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-e32",
+      "to": "f3-e33",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-32 to E-33.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-32 నుండి E-33 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-33 to E-32.",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-33 నుండి E-32 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-e33",
+      "to": "f3-e34",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-33 to E-34.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-33 నుండి E-34 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-34 to E-33.",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-34 నుండి E-33 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-f31",
+      "to": "f3-f32",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-31 to F-32.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-31 నుండి F-32 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-32 to F-31.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-32 నుండి F-31 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-f32",
+      "to": "f3-f33",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-32 to F-33.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-32 నుండి F-33 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-33 to F-32.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-33 నుండి F-32 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-f33",
+      "to": "f3-f34",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-33 to F-34.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-33 నుండి F-34 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-34 to F-33.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-34 నుండి F-33 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-ab",
+      "to": "f3-a31",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From AB-03 junction, turn into Aakash Block 3.66m corridor to reach A-31.",
+      "instructionTe": "AB-03 నుండి Aakash Block కారిడార్‌లోకి తిరిగి A-31 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk down Aakash Block corridor from A-31 back to AB-03.",
+      "reverseInstructionTe": "A-31 నుండి Aakash Block కారిడార్‌ ద్వారా AB-03 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f3-ab",
+      "to": "f3-b31",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From AB-03, enter Vayu Block corridor toward B-31.",
+      "instructionTe": "AB-03 నుండి Vayu Block కారిడార్‌లో B-31 వైపు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk down Vayu Block corridor from B-31 back to AB-03.",
+      "reverseInstructionTe": "B-31 నుండి Vayu Block కారిడార్‌లో AB-03 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f3-ab",
+      "to": "f3-stairs-left",
+      "distanceMeters": 15,
+      "walkSeconds": 12,
+      "instructionEn": "Walk from AB-03 to the West Stairs landing.",
+      "instructionTe": "AB-03 నుండి West Stairs దగ్గరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Exit the West Stairs into AB-03 junction.",
+      "reverseInstructionTe": "West Stairs నుండి AB-03 జంక్షన్‌లోకి రండి."
+    },
+    {
+      "from": "f3-stairs-left",
+      "to": "f3-c31",
+      "distanceMeters": 16,
+      "walkSeconds": 14,
+      "instructionEn": "Walk northeast from West Stairs along Prudhvi Block corridor to C-31.",
+      "instructionTe": "West Stairs నుండి Prudhvi Block కారిడార్‌లో C-31 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk southwest along Prudhvi Block corridor from C-31 to West Stairs.",
+      "reverseInstructionTe": "C-31 నుండి Prudhvi Block కారిడార్‌లో West Stairs కి రండి."
+    },
+    {
+      "from": "f3-c32",
+      "to": "f3-d31",
+      "distanceMeters": 25,
+      "walkSeconds": 20,
+      "instructionEn": "Turn right around the north courtyard corner past Open-to-Sky from C-32 into Teja Block (D-31).",
+      "instructionTe": "C-32 వద్ద కుడివైపు తిరిగి Teja Block లోని D-31 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Turn left around the north courtyard corner from D-31 into Prudhvi Block (C-32).",
+      "reverseInstructionTe": "D-31 నుండి ఎడమవైపు తిరిగి Prudhvi Block లోని C-32 కి వెళ్ళండి."
+    },
+    {
+      "from": "f3-d34",
+      "to": "f3-lift",
+      "distanceMeters": 14,
+      "walkSeconds": 12,
+      "instructionEn": "Continue past D-34 to the Lift & East Stairs.",
+      "instructionTe": "D-34 దాటి Lift & East Stairs దగ్గరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk from the Lift into Teja Block corridor toward D-34.",
+      "reverseInstructionTe": "Lift నుండి Teja Block కారిడార్‌లోకి D-34 వైపు వెళ్ళండి."
+    },
+    {
+      "from": "f3-lift",
+      "to": "f3-ef",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "Walk past Open-to-Sky from the Lift into EF-03 junction.",
+      "instructionTe": "Lift నుండి Open-to-Sky దాటి EF-03 జంక్షన్‌లోకి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk from EF-03 toward the Lift & Teja Block.",
+      "reverseInstructionTe": "EF-03 నుండి Lift & Teja Block వైపు వెళ్ళండి."
+    },
+    {
+      "from": "f3-ef",
+      "to": "f3-e31",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From EF-03, walk northeast into Varun Block corridor to E-31.",
+      "instructionTe": "EF-03 నుండి Varun Block కారిడార్‌లో E-31 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk southwest along Varun Block corridor from E-31 to EF-03.",
+      "reverseInstructionTe": "E-31 నుండి Varun Block కారిడార్‌లో EF-03 కి రండి."
+    },
+    {
+      "from": "f3-ef",
+      "to": "f3-f31",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From EF-03, walk southeast into Agni Block corridor to F-31.",
+      "instructionTe": "EF-03 నుండి Agni Block కారిడార్‌లో F-31 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk northwest along Agni Block corridor from F-31 to EF-03.",
+      "reverseInstructionTe": "F-31 నుండి Agni Block కారిడార్‌లో EF-03 కి రండి."
+    },
+    {
+      "from": "f3-ab",
+      "to": "f3-g03",
+      "distanceMeters": 38,
+      "walkSeconds": 30,
+      "instructionEn": "From AB-03, take the south courtyard walkway past Open-to-Sky to G-03 ARYABATTA CENTER FOR COMPUTING.",
+      "instructionTe": "AB-03 నుండి దక్షిణ కారిడార్‌లో వెళితే G-03 వస్తుంది.",
+      "reverseInstructionEn": "Exit G-03 on the west side past Open-to-Sky to AB-03.",
+      "reverseInstructionTe": "G-03 పడమర దారి నుండి AB-03 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f3-ef",
+      "to": "f3-g03",
+      "distanceMeters": 38,
+      "walkSeconds": 30,
+      "instructionEn": "From EF-03, take the south courtyard walkway past Open-to-Sky to G-03 ARYABATTA CENTER FOR COMPUTING.",
+      "instructionTe": "EF-03 నుండి దక్షిణ కారిడార్‌లో వెళితే G-03 వస్తుంది.",
+      "reverseInstructionEn": "Exit G-03 on the east side past Open-to-Sky to EF-03.",
+      "reverseInstructionTe": "G-03 తూర్పు దారి నుండి EF-03 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f4-a41",
+      "to": "f4-a42",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-41 to A-42.",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-41 నుండి A-42 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-42 to A-41.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-42 నుండి A-41 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-a42",
+      "to": "f4-a43e43",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-42 to A-43 (E-43).",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-42 నుండి A-43 (E-43) వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-43 (E-43) to A-42.",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-43 (E-43) నుండి A-42 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-a43e43",
+      "to": "f4-a44e44",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Aakash Block corridor from A-43 (E-43) to A-44 (E-44).",
+      "instructionTe": "Aakash Block కారిడార్‌లో A-43 (E-43) నుండి A-44 (E-44) వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Aakash Block corridor from A-44 (E-44) to A-43 (E-43).",
+      "reverseInstructionTe": "Aakash Block కారిడార్‌లో A-44 (E-44) నుండి A-43 (E-43) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-b41a",
+      "to": "f4-b41b",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-41(A) to B-41(B).",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-41(A) నుండి B-41(B) వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-41(B) to B-41(A).",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-41(B) నుండి B-41(A) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-b41b",
+      "to": "f4-b42",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-41(B) to B-42.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-41(B) నుండి B-42 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-42 to B-41(B).",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-42 నుండి B-41(B) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-b42",
+      "to": "f4-b43",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-42 to B-43.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-42 నుండి B-43 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-43 to B-42.",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-43 నుండి B-42 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-b43",
+      "to": "f4-b44",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Vayu Block corridor from B-43 to B-44.",
+      "instructionTe": "Vayu Block కారిడార్‌లో B-43 నుండి B-44 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Vayu Block corridor from B-44 to B-43.",
+      "reverseInstructionTe": "Vayu Block కారిడార్‌లో B-44 నుండి B-43 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-c41",
+      "to": "f4-c42",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Prudhvi Block corridor from C-41 to C-42.",
+      "instructionTe": "Prudhvi Block కారిడార్‌లో C-41 నుండి C-42 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Prudhvi Block corridor from C-42 to C-41.",
+      "reverseInstructionTe": "Prudhvi Block కారిడార్‌లో C-42 నుండి C-41 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-c42",
+      "to": "f4-c43",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Prudhvi Block corridor from C-42 to C-43.",
+      "instructionTe": "Prudhvi Block కారిడార్‌లో C-42 నుండి C-43 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Prudhvi Block corridor from C-43 to C-42.",
+      "reverseInstructionTe": "Prudhvi Block కారిడార్‌లో C-43 నుండి C-42 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-d41",
+      "to": "f4-d42",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-41 to D-42.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-41 నుండి D-42 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-42 to D-41.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-42 నుండి D-41 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-d42",
+      "to": "f4-d43",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-42 to D-43.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-42 నుండి D-43 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-43 to D-42.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-43 నుండి D-42 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-d43",
+      "to": "f4-d44",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Teja Block corridor from D-43 to D-44.",
+      "instructionTe": "Teja Block కారిడార్‌లో D-43 నుండి D-44 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Teja Block corridor from D-44 to D-43.",
+      "reverseInstructionTe": "Teja Block కారిడార్‌లో D-44 నుండి D-43 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-e41a",
+      "to": "f4-e41b",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-41(A) to E-41(B).",
+      "instructionTe": "Varun Block కారిడార్‌లో E-41(A) నుండి E-41(B) వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-41(B) to E-41(A).",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-41(B) నుండి E-41(A) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-e41b",
+      "to": "f4-e42",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-41(B) to E-42.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-41(B) నుండి E-42 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-42 to E-41(B).",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-42 నుండి E-41(B) వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-e42",
+      "to": "f4-e43",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-42 to E-43.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-42 నుండి E-43 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-43 to E-42.",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-43 నుండి E-42 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-e43",
+      "to": "f4-e44",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Varun Block corridor from E-43 to E-44.",
+      "instructionTe": "Varun Block కారిడార్‌లో E-43 నుండి E-44 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Varun Block corridor from E-44 to E-43.",
+      "reverseInstructionTe": "Varun Block కారిడార్‌లో E-44 నుండి E-43 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-f41",
+      "to": "f4-f42",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-41 to F-42.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-41 నుండి F-42 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-42 to F-41.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-42 నుండి F-41 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-f42",
+      "to": "f4-f43",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-42 to F-43.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-42 నుండి F-43 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-43 to F-42.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-43 నుండి F-42 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-f43",
+      "to": "f4-f44",
+      "distanceMeters": 12,
+      "walkSeconds": 10,
+      "instructionEn": "Walk along the Agni Block corridor from F-43 to F-44.",
+      "instructionTe": "Agni Block కారిడార్‌లో F-43 నుండి F-44 వరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk back along the Agni Block corridor from F-44 to F-43.",
+      "reverseInstructionTe": "Agni Block కారిడార్‌లో F-44 నుండి F-43 వరకు వెనక్కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-ab",
+      "to": "f4-a41",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From AB-04 junction, turn into Aakash Block 3.66m corridor to reach A-41.",
+      "instructionTe": "AB-04 నుండి Aakash Block కారిడార్‌లోకి తిరిగి A-41 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk down Aakash Block corridor from A-41 back to AB-04.",
+      "reverseInstructionTe": "A-41 నుండి Aakash Block కారిడార్‌ ద్వారా AB-04 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f4-ab",
+      "to": "f4-b41a",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From AB-04, enter Vayu Block corridor toward B-41(A).",
+      "instructionTe": "AB-04 నుండి Vayu Block కారిడార్‌లో B-41(A) వైపు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk down Vayu Block corridor from B-41(A) back to AB-04.",
+      "reverseInstructionTe": "B-41(A) నుండి Vayu Block కారిడార్‌లో AB-04 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f4-ab",
+      "to": "f4-stairs-left",
+      "distanceMeters": 15,
+      "walkSeconds": 12,
+      "instructionEn": "Walk from AB-04 to the West Stairs landing.",
+      "instructionTe": "AB-04 నుండి West Stairs దగ్గరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Exit the West Stairs into AB-04 junction.",
+      "reverseInstructionTe": "West Stairs నుండి AB-04 జంక్షన్‌లోకి రండి."
+    },
+    {
+      "from": "f4-stairs-left",
+      "to": "f4-c41",
+      "distanceMeters": 16,
+      "walkSeconds": 14,
+      "instructionEn": "Walk northeast from West Stairs along Prudhvi Block corridor to C-41.",
+      "instructionTe": "West Stairs నుండి Prudhvi Block కారిడార్‌లో C-41 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk southwest along Prudhvi Block corridor from C-41 to West Stairs.",
+      "reverseInstructionTe": "C-41 నుండి Prudhvi Block కారిడార్‌లో West Stairs కి రండి."
+    },
+    {
+      "from": "f4-c43",
+      "to": "f4-d41",
+      "distanceMeters": 25,
+      "walkSeconds": 20,
+      "instructionEn": "Turn right around the north courtyard corner past Open-to-Sky from C-43 into Teja Block (D-41).",
+      "instructionTe": "C-43 వద్ద కుడివైపు తిరిగి Teja Block లోని D-41 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Turn left around the north courtyard corner from D-41 into Prudhvi Block (C-43).",
+      "reverseInstructionTe": "D-41 నుండి ఎడమవైపు తిరిగి Prudhvi Block లోని C-43 కి వెళ్ళండి."
+    },
+    {
+      "from": "f4-d44",
+      "to": "f4-lift",
+      "distanceMeters": 14,
+      "walkSeconds": 12,
+      "instructionEn": "Continue past D-44 to the Lift & East Stairs.",
+      "instructionTe": "D-44 దాటి Lift & East Stairs దగ్గరకు వెళ్ళండి.",
+      "reverseInstructionEn": "Walk from the Lift into Teja Block corridor toward D-44.",
+      "reverseInstructionTe": "Lift నుండి Teja Block కారిడార్‌లోకి D-44 వైపు వెళ్ళండి."
+    },
+    {
+      "from": "f4-lift",
+      "to": "f4-ef",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "Walk past Open-to-Sky from the Lift into EF-04 junction.",
+      "instructionTe": "Lift నుండి Open-to-Sky దాటి EF-04 జంక్షన్‌లోకి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk from EF-04 toward the Lift & Teja Block.",
+      "reverseInstructionTe": "EF-04 నుండి Lift & Teja Block వైపు వెళ్ళండి."
+    },
+    {
+      "from": "f4-ef",
+      "to": "f4-e41a",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From EF-04, walk northeast into Varun Block corridor to E-41(A).",
+      "instructionTe": "EF-04 నుండి Varun Block కారిడార్‌లో E-41(A) కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk southwest along Varun Block corridor from E-41(A) to EF-04.",
+      "reverseInstructionTe": "E-41(A) నుండి Varun Block కారిడార్‌లో EF-04 కి రండి."
+    },
+    {
+      "from": "f4-ef",
+      "to": "f4-f41",
+      "distanceMeters": 18,
+      "walkSeconds": 15,
+      "instructionEn": "From EF-04, walk southeast into Agni Block corridor to F-41.",
+      "instructionTe": "EF-04 నుండి Agni Block కారిడార్‌లో F-41 కి వెళ్ళండి.",
+      "reverseInstructionEn": "Walk northwest along Agni Block corridor from F-41 to EF-04.",
+      "reverseInstructionTe": "F-41 నుండి Agni Block కారిడార్‌లో EF-04 కి రండి."
+    },
+    {
+      "from": "f4-ab",
+      "to": "f4-g04",
+      "distanceMeters": 38,
+      "walkSeconds": 30,
+      "instructionEn": "From AB-04, take the south courtyard walkway past Open-to-Sky to G-04 ABDUL KALAM CENTER FOR NATIONAL BUILDING.",
+      "instructionTe": "AB-04 నుండి దక్షిణ కారిడార్‌లో వెళితే G-04 వస్తుంది.",
+      "reverseInstructionEn": "Exit G-04 on the west side past Open-to-Sky to AB-04.",
+      "reverseInstructionTe": "G-04 పడమర దారి నుండి AB-04 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "f4-ef",
+      "to": "f4-g04",
+      "distanceMeters": 38,
+      "walkSeconds": 30,
+      "instructionEn": "From EF-04, take the south courtyard walkway past Open-to-Sky to G-04 ABDUL KALAM CENTER FOR NATIONAL BUILDING.",
+      "instructionTe": "EF-04 నుండి దక్షిణ కారిడార్‌లో వెళితే G-04 వస్తుంది.",
+      "reverseInstructionEn": "Exit G-04 on the east side past Open-to-Sky to EF-04.",
+      "reverseInstructionTe": "G-04 తూర్పు దారి నుండి EF-04 జంక్షన్‌కి రండి."
+    },
+    {
+      "from": "academic-lobby",
+      "to": "f2-lift",
+      "distanceMeters": 20,
+      "walkSeconds": 30,
+      "instructionEn": "Take the Lift or East Stairs up from Ground Lobby to the 2nd Floor.",
+      "instructionTe": "Ground Lobby నుండి Lift లేదా Stairs లో 2nd Floor కి వెళ్ళండి.",
+      "reverseInstructionEn": "Take the Lift or East Stairs down from 2nd Floor to Ground Lobby.",
+      "reverseInstructionTe": "2nd Floor నుండి Lift లో Ground Lobby కి దిగండి."
+    },
+    {
+      "from": "academic-lobby",
+      "to": "f2-stairs-left",
+      "distanceMeters": 20,
+      "walkSeconds": 32,
+      "instructionEn": "Take the West Stairs up from Ground Lobby to 2nd Floor (near Aakash/Vayu).",
+      "instructionTe": "Ground Lobby నుండి West Stairs లో 2nd Floor కి వెళ్ళండి.",
+      "reverseInstructionEn": "Take the West Stairs down from 2nd Floor to Ground Lobby.",
+      "reverseInstructionTe": "2nd Floor West Stairs నుండి Ground Lobby కి దిగండి."
+    },
+    {
+      "from": "f2-lift",
+      "to": "f3-lift",
+      "distanceMeters": 10,
+      "walkSeconds": 20,
+      "instructionEn": "Take the Lift/Stairs up 1 floor from 2nd Floor to 3rd Floor.",
+      "instructionTe": "Lift లో 2nd Floor నుండి 3rd Floor కి వెళ్ళండి.",
+      "reverseInstructionEn": "Take the Lift/Stairs down 1 floor from 3rd Floor to 2nd Floor.",
+      "reverseInstructionTe": "Lift లో 3rd Floor నుండి 2nd Floor కి దిగండి."
+    },
+    {
+      "from": "f3-lift",
+      "to": "f4-lift",
+      "distanceMeters": 10,
+      "walkSeconds": 20,
+      "instructionEn": "Take the Lift/Stairs up 1 floor from 3rd Floor to 4th Floor.",
+      "instructionTe": "Lift లో 3rd Floor నుండి 4th Floor కి వెళ్ళండి.",
+      "reverseInstructionEn": "Take the Lift/Stairs down 1 floor from 4th Floor to 3rd Floor.",
+      "reverseInstructionTe": "Lift లో 4th Floor నుండి 3rd Floor కి దిగండి."
+    },
+    {
+      "from": "f2-lift",
+      "to": "f4-lift",
+      "distanceMeters": 15,
+      "walkSeconds": 28,
+      "instructionEn": "Take the Lift directly up from 2nd Floor to 4th Floor.",
+      "instructionTe": "Lift లో నేరుగా 2nd Floor నుండి 4th Floor కి వెళ్ళండి.",
+      "reverseInstructionEn": "Take the Lift directly down from 4th Floor to 2nd Floor.",
+      "reverseInstructionTe": "Lift లో నేరుగా 4th Floor నుండి 2nd Floor కి దిగండి."
+    },
+    {
+      "from": "f2-stairs-left",
+      "to": "f3-stairs-left",
+      "distanceMeters": 14,
+      "walkSeconds": 24,
+      "instructionEn": "Take the West Stairs up from 2nd Floor to 3rd Floor.",
+      "instructionTe": "West Stairs లో 2nd Floor నుండి 3rd Floor కి వెళ్ళండి.",
+      "reverseInstructionEn": "Take the West Stairs down from 3rd Floor to 2nd Floor.",
+      "reverseInstructionTe": "West Stairs లో 3rd Floor నుండి 2nd Floor కి దిగండి."
+    },
+    {
+      "from": "f3-stairs-left",
+      "to": "f4-stairs-left",
+      "distanceMeters": 14,
+      "walkSeconds": 24,
+      "instructionEn": "Take the West Stairs up from 3rd Floor to 4th Floor.",
+      "instructionTe": "West Stairs లో 3rd Floor నుండి 4th Floor కి వెళ్ళండి.",
+      "reverseInstructionEn": "Take the West Stairs down from 4th Floor to 3rd Floor.",
+      "reverseInstructionTe": "West Stairs లో 4th Floor నుండి 3rd Floor కి దిగండి."
+    }
+  ],
+  "floorPlans": [
+    {
+      "floor": 2,
+      "title": "SECOND FLOOR PLAN",
+      "shortTitle": "2nd Floor",
+      "liftNodeId": "f2-lift",
+      "stairsNodeIds": [
+        "f2-stairs-left",
+        "f2-lift"
+      ],
+      "rooms": [
+        {
+          "nodeId": "f2-ab",
+          "roomCode": "AB-02",
+          "label": "JUNCTION",
+          "wing": "AB Hub",
+          "category": "facility",
+          "color": "#574b44",
+          "type": "path",
+          "d": "M 268 258 A 48 48 0 0 0 268 342 Z",
+          "labelX": 244,
+          "labelY": 300,
+          "labelRotate": 0
+        },
+        {
+          "nodeId": "f2-ef",
+          "roomCode": "EF-02",
+          "label": "JUNCTION",
+          "wing": "EF Hub",
+          "category": "facility",
+          "color": "#574b44",
+          "type": "path",
+          "d": "M 632 258 A 48 48 0 0 1 632 342 Z",
+          "labelX": 656,
+          "labelY": 300,
+          "labelRotate": 0
+        },
+        {
+          "nodeId": "f2-stairs-left",
+          "roomCode": "STAIRS",
+          "label": "LANDING",
+          "wing": "Transition",
+          "category": "stairs",
+          "color": "#9ca3af",
+          "type": "polygon",
+          "points": "286,256 306,236 318,248 298,268",
+          "labelX": 302,
+          "labelY": 252,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-lift",
+          "roomCode": "LIFT",
+          "label": "LIFT / STAIRS",
+          "wing": "Transition",
+          "category": "lift",
+          "color": "#d4c36a",
+          "type": "polygon",
+          "points": "566,252 578,240 590,252 578,264",
+          "labelX": 578,
+          "labelY": 252,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-a21",
+          "roomCode": "A-21",
+          "label": "CSE STAFF ROOM-2",
+          "wing": "Aakash Block",
+          "category": "staff",
+          "color": "#a5a87a",
+          "type": "polygon",
+          "points": "280.9,376.8 248.3,409.3 280.9,441.8 313.4,409.3",
+          "labelX": 280.9,
+          "labelY": 409.3,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-a22",
+          "roomCode": "A-22",
+          "label": "CENTRE FOR COMPUTING",
+          "wing": "Aakash Block",
+          "category": "lab",
+          "color": "#9ba86c",
+          "type": "polygon",
+          "points": "248.3,409.3 215.8,441.8 248.3,474.4 280.9,441.8",
+          "labelX": 248.3,
+          "labelY": 441.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-a23",
+          "roomCode": "A-23",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#798c66",
+          "type": "polygon",
+          "points": "215.8,441.8 183.3,474.4 215.8,506.9 248.3,474.4",
+          "labelX": 215.8,
+          "labelY": 474.4,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-a24",
+          "roomCode": "A-24",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#687b55",
+          "type": "polygon",
+          "points": "183.3,474.4 150.8,506.9 183.3,539.4 215.8,506.9",
+          "labelX": 183.3,
+          "labelY": 506.9,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-b21a",
+          "roomCode": "B-21(A)",
+          "label": "GENTS TOILET",
+          "wing": "Vayu Block",
+          "category": "toilet",
+          "color": "#c2c7cc",
+          "type": "polygon",
+          "points": "285.1,227.5 268.1,210.5 300.7,178 317.6,194.9",
+          "labelX": 292.9,
+          "labelY": 202.7,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-b21b",
+          "roomCode": "B-21(B)",
+          "label": "LADIES TOILET",
+          "wing": "Vayu Block",
+          "category": "toilet",
+          "color": "#d5d9de",
+          "type": "polygon",
+          "points": "268.1,210.5 251.2,193.5 283.7,161 300.7,178",
+          "labelX": 275.9,
+          "labelY": 185.8,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-b22",
+          "roomCode": "B-22",
+          "label": "LECTURE HALL",
+          "wing": "Vayu Block",
+          "category": "lecture",
+          "color": "#8c939c",
+          "type": "polygon",
+          "points": "251.2,193.5 218.6,161 251.2,128.5 283.7,161",
+          "labelX": 251.2,
+          "labelY": 161,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-b23",
+          "roomCode": "B-23",
+          "label": "LECTURE HALL",
+          "wing": "Vayu Block",
+          "category": "lecture",
+          "color": "#767d87",
+          "type": "polygon",
+          "points": "218.6,161 186.1,128.5 218.6,96 251.2,128.5",
+          "labelX": 218.6,
+          "labelY": 128.5,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-b24",
+          "roomCode": "B-24",
+          "label": "LECTURE HALL",
+          "wing": "Vayu Block",
+          "category": "lecture",
+          "color": "#5f6770",
+          "type": "polygon",
+          "points": "186.1,128.5 153.6,96 186.1,63.4 218.6,96",
+          "labelX": 186.1,
+          "labelY": 96,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-c21",
+          "roomCode": "C-21",
+          "label": "EEE STAFF ROOM",
+          "wing": "Prudhvi Block",
+          "category": "staff",
+          "color": "#a88d52",
+          "type": "polygon",
+          "points": "327.2,242.2 368.2,201.2 338.5,171.5 297.5,212.5",
+          "labelX": 332.8,
+          "labelY": 206.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-c22",
+          "roomCode": "C-22",
+          "label": "LECTURE HALL",
+          "wing": "Prudhvi Block",
+          "category": "lecture",
+          "color": "#96855c",
+          "type": "polygon",
+          "points": "368.2,201.2 409.2,160.2 379.5,130.5 338.5,171.5",
+          "labelX": 373.8,
+          "labelY": 165.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-d21",
+          "roomCode": "D-21",
+          "label": "ECE STAFF ROOM",
+          "wing": "Teja Block",
+          "category": "staff",
+          "color": "#4d3538",
+          "type": "polygon",
+          "points": "467,135.2 499.5,167.7 529.2,138 496.7,105.5",
+          "labelX": 498.1,
+          "labelY": 136.6,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-d22",
+          "roomCode": "D-22",
+          "label": "VLSI ROOM",
+          "wing": "Teja Block",
+          "category": "lab",
+          "color": "#785d5c",
+          "type": "polygon",
+          "points": "499.5,167.7 532,200.2 561.7,170.5 529.2,138",
+          "labelX": 530.6,
+          "labelY": 169.1,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-d23",
+          "roomCode": "D-23",
+          "label": "DSP LAB",
+          "wing": "Teja Block",
+          "category": "lab",
+          "color": "#8c7d7c",
+          "type": "polygon",
+          "points": "532,200.2 564.6,232.8 594.2,203.1 561.7,170.5",
+          "labelX": 563.1,
+          "labelY": 201.6,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-e21a",
+          "roomCode": "E-21(A)",
+          "label": "GENTS TOILET",
+          "wing": "Varun Block",
+          "category": "toilet",
+          "color": "#c2c7cc",
+          "type": "polygon",
+          "points": "617.7,224.6 634.7,207.7 602.2,175.1 585.2,192.1",
+          "labelX": 609.9,
+          "labelY": 199.9,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-e21b",
+          "roomCode": "E-21(B)",
+          "label": "LADIES TOILET",
+          "wing": "Varun Block",
+          "category": "toilet",
+          "color": "#d5d9de",
+          "type": "polygon",
+          "points": "634.7,207.7 651.7,190.7 619.1,158.2 602.2,175.1",
+          "labelX": 626.9,
+          "labelY": 182.9,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-e22",
+          "roomCode": "E-22",
+          "label": "LCS ROOM",
+          "wing": "Varun Block",
+          "category": "lab",
+          "color": "#80a3a8",
+          "type": "polygon",
+          "points": "651.7,190.7 684.2,158.2 651.7,125.6 619.1,158.2",
+          "labelX": 651.7,
+          "labelY": 158.2,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-e23",
+          "roomCode": "E-23",
+          "label": "LECTURE HALL",
+          "wing": "Varun Block",
+          "category": "lecture",
+          "color": "#6c97a3",
+          "type": "polygon",
+          "points": "684.2,158.2 716.7,125.6 684.2,93.1 651.7,125.6",
+          "labelX": 684.2,
+          "labelY": 125.6,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-e24",
+          "roomCode": "E-24",
+          "label": "LECTURE HALL",
+          "wing": "Varun Block",
+          "category": "lecture",
+          "color": "#548a9c",
+          "type": "polygon",
+          "points": "716.7,125.6 749.2,93.1 716.7,60.6 684.2,93.1",
+          "labelX": 716.7,
+          "labelY": 93.1,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f2-f21",
+          "roomCode": "F-21",
+          "label": "MECH STAFF ROOM",
+          "wing": "Agni Block",
+          "category": "staff",
+          "color": "#c7b9ae",
+          "type": "polygon",
+          "points": "619.1,376.8 660.2,417.8 627.6,450.3 586.6,409.3",
+          "labelX": 623.4,
+          "labelY": 413.5,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-f22",
+          "roomCode": "F-22",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#b89681",
+          "type": "polygon",
+          "points": "660.2,417.8 701.2,458.8 668.6,491.3 627.6,450.3",
+          "labelX": 664.4,
+          "labelY": 454.6,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-f23",
+          "roomCode": "F-23",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#ba7d66",
+          "type": "polygon",
+          "points": "701.2,458.8 742.2,499.8 709.7,532.3 668.6,491.3",
+          "labelX": 705.4,
+          "labelY": 495.6,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f2-g02",
+          "roomCode": "G-02",
+          "label": "G-02 LIBRARY",
+          "wing": "G Block",
+          "category": "facility",
+          "color": "#5b5539",
+          "type": "polygon",
+          "points": "320,415 362,373 450,461 538,373 580,415 450,545",
+          "labelX": 450,
+          "labelY": 495,
+          "labelRotate": 0,
+          "subLabels": [
+            {
+              "text": "G-02 LIBRARY",
+              "x": 450,
+              "y": 492
+            },
+            {
+              "text": "DIGITAL LIBRARY",
+              "x": 356,
+              "y": 422,
+              "rotate": -45
+            },
+            {
+              "text": "STAFF AREA",
+              "x": 374,
+              "y": 400,
+              "rotate": -45
+            }
+          ]
+        }
+      ],
+      "corridorSegments": [
+        {
+          "x1": 285.1,
+          "y1": 355.6,
+          "x2": 138,
+          "y2": 502.6
+        },
+        {
+          "x1": 289.3,
+          "y1": 248.7,
+          "x2": 140.9,
+          "y2": 100.2
+        },
+        {
+          "x1": 322.9,
+          "y1": 263.4,
+          "x2": 421.9,
+          "y2": 164.4
+        },
+        {
+          "x1": 445.8,
+          "y1": 130.9,
+          "x2": 560.3,
+          "y2": 245.5
+        },
+        {
+          "x1": 613.5,
+          "y1": 245.9,
+          "x2": 762,
+          "y2": 97.4
+        },
+        {
+          "x1": 614.9,
+          "y1": 355.6,
+          "x2": 754.9,
+          "y2": 495.6
+        }
+      ]
+    },
+    {
+      "floor": 3,
+      "title": "THIRD FLOOR PLAN",
+      "shortTitle": "3rd Floor",
+      "liftNodeId": "f3-lift",
+      "stairsNodeIds": [
+        "f3-stairs-left",
+        "f3-lift"
+      ],
+      "rooms": [
+        {
+          "nodeId": "f3-ab",
+          "roomCode": "AB-03",
+          "label": "LECTURE HALL",
+          "wing": "AB Hub",
+          "category": "lecture",
+          "color": "#8c7f72",
+          "type": "path",
+          "d": "M 268 258 A 48 48 0 0 0 268 342 Z",
+          "labelX": 244,
+          "labelY": 300,
+          "labelRotate": 0
+        },
+        {
+          "nodeId": "f3-ef",
+          "roomCode": "EF-03",
+          "label": "LECTURE HALL",
+          "wing": "EF Hub",
+          "category": "lecture",
+          "color": "#8c7f72",
+          "type": "path",
+          "d": "M 632 258 A 48 48 0 0 1 632 342 Z",
+          "labelX": 656,
+          "labelY": 300,
+          "labelRotate": 0
+        },
+        {
+          "nodeId": "f3-stairs-left",
+          "roomCode": "STAIRS",
+          "label": "LANDING",
+          "wing": "Transition",
+          "category": "stairs",
+          "color": "#9ca3af",
+          "type": "polygon",
+          "points": "286,256 306,236 318,248 298,268",
+          "labelX": 302,
+          "labelY": 252,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-lift",
+          "roomCode": "LIFT",
+          "label": "LIFT / STAIRS",
+          "wing": "Transition",
+          "category": "lift",
+          "color": "#d4c36a",
+          "type": "polygon",
+          "points": "566,252 578,240 590,252 578,264",
+          "labelX": 578,
+          "labelY": 252,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-a31",
+          "roomCode": "A-31",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#adb57a",
+          "type": "polygon",
+          "points": "280.9,376.8 248.3,409.3 280.9,441.8 313.4,409.3",
+          "labelX": 280.9,
+          "labelY": 409.3,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-a32",
+          "roomCode": "A-32",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#a4b36d",
+          "type": "polygon",
+          "points": "248.3,409.3 215.8,441.8 248.3,474.4 280.9,441.8",
+          "labelX": 248.3,
+          "labelY": 441.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-a33",
+          "roomCode": "A-33",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#8fa465",
+          "type": "polygon",
+          "points": "215.8,441.8 183.3,474.4 215.8,506.9 248.3,474.4",
+          "labelX": 215.8,
+          "labelY": 474.4,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-a34",
+          "roomCode": "A-34",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#769454",
+          "type": "polygon",
+          "points": "183.3,474.4 150.8,506.9 183.3,539.4 215.8,506.9",
+          "labelX": 183.3,
+          "labelY": 506.9,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-b31",
+          "roomCode": "B-31",
+          "label": "ELECTRICAL PROJECTS LAB",
+          "wing": "Vayu Block",
+          "category": "lab",
+          "color": "#c9cfd4",
+          "type": "polygon",
+          "points": "285.1,227.5 252.6,194.9 285.1,162.4 317.6,194.9",
+          "labelX": 285.1,
+          "labelY": 194.9,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-b32",
+          "roomCode": "B-32",
+          "label": "RESEARCH LAB",
+          "wing": "Vayu Block",
+          "category": "lab",
+          "color": "#b6bec4",
+          "type": "polygon",
+          "points": "252.6,194.9 220,162.4 252.6,129.9 285.1,162.4",
+          "labelX": 252.6,
+          "labelY": 162.4,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-b33",
+          "roomCode": "B-33",
+          "label": "LECTURE HALL",
+          "wing": "Vayu Block",
+          "category": "lecture",
+          "color": "#a2acb3",
+          "type": "polygon",
+          "points": "220,162.4 187.5,129.9 220,97.4 252.6,129.9",
+          "labelX": 220,
+          "labelY": 129.9,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-b34",
+          "roomCode": "B-34",
+          "label": "IQAC OFFICE",
+          "wing": "Vayu Block",
+          "category": "staff",
+          "color": "#8896a3",
+          "type": "polygon",
+          "points": "187.5,129.9 155,97.4 187.5,64.8 220,97.4",
+          "labelX": 187.5,
+          "labelY": 97.4,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-c31",
+          "roomCode": "C-31",
+          "label": "EEE STAFF ROOM",
+          "wing": "Prudhvi Block",
+          "category": "staff",
+          "color": "#c29c46",
+          "type": "polygon",
+          "points": "327.2,242.2 368.2,201.2 338.5,171.5 297.5,212.5",
+          "labelX": 332.8,
+          "labelY": 206.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-c32",
+          "roomCode": "C-32",
+          "label": "POWER SYSTEM LAB",
+          "wing": "Prudhvi Block",
+          "category": "lab",
+          "color": "#c9b377",
+          "type": "polygon",
+          "points": "368.2,201.2 409.2,160.2 379.5,130.5 338.5,171.5",
+          "labelX": 373.8,
+          "labelY": 165.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-d31",
+          "roomCode": "D-31",
+          "label": "ECE STAFF ROOM",
+          "wing": "Teja Block",
+          "category": "staff",
+          "color": "#8a687f",
+          "type": "polygon",
+          "points": "467,135.2 491.7,159.9 521.4,130.2 496.7,105.5",
+          "labelX": 494.2,
+          "labelY": 132.7,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-d32",
+          "roomCode": "D-32",
+          "label": "DIGITAL COMMUNICATION LAB",
+          "wing": "Teja Block",
+          "category": "lab",
+          "color": "#a8989c",
+          "type": "polygon",
+          "points": "491.7,159.9 516.5,184.7 546.2,155 521.4,130.2",
+          "labelX": 518.9,
+          "labelY": 157.4,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-d33",
+          "roomCode": "D-33",
+          "label": "IC/PDC LAB",
+          "wing": "Teja Block",
+          "category": "lab",
+          "color": "#c4b6a3",
+          "type": "polygon",
+          "points": "516.5,184.7 541.2,209.4 570.9,179.7 546.2,155",
+          "labelX": 543.7,
+          "labelY": 182.2,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-d34",
+          "roomCode": "D-34",
+          "label": "EDC/ECA LAB",
+          "wing": "Teja Block",
+          "category": "lab",
+          "color": "#d1ccb6",
+          "type": "polygon",
+          "points": "541.2,209.4 566,234.2 595.7,204.5 570.9,179.7",
+          "labelX": 568.4,
+          "labelY": 206.9,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-e31",
+          "roomCode": "E-31",
+          "label": "LECTURE HALL",
+          "wing": "Varun Block",
+          "category": "lecture",
+          "color": "#d9dad5",
+          "type": "polygon",
+          "points": "617.7,224.6 650.3,192.1 617.7,159.6 585.2,192.1",
+          "labelX": 617.7,
+          "labelY": 192.1,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-e32",
+          "roomCode": "E-32",
+          "label": "LECTURE HALL",
+          "wing": "Varun Block",
+          "category": "lecture",
+          "color": "#c9d2d4",
+          "type": "polygon",
+          "points": "650.3,192.1 682.8,159.6 650.3,127.1 617.7,159.6",
+          "labelX": 650.3,
+          "labelY": 159.6,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-e33",
+          "roomCode": "E-33",
+          "label": "LECTURE HALL",
+          "wing": "Varun Block",
+          "category": "lecture",
+          "color": "#b4cbd1",
+          "type": "polygon",
+          "points": "682.8,159.6 715.3,127.1 682.8,94.5 650.3,127.1",
+          "labelX": 682.8,
+          "labelY": 127.1,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-e34",
+          "roomCode": "E-34",
+          "label": "CIVIL STAFF ROOM",
+          "wing": "Varun Block",
+          "category": "staff",
+          "color": "#92c5d4",
+          "type": "polygon",
+          "points": "715.3,127.1 747.8,94.5 715.3,62 682.8,94.5",
+          "labelX": 715.3,
+          "labelY": 94.5,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f3-f31",
+          "roomCode": "F-31",
+          "label": "MECH STAFF ROOM",
+          "wing": "Agni Block",
+          "category": "staff",
+          "color": "#d9cec3",
+          "type": "polygon",
+          "points": "619.1,376.8 651.7,409.3 619.1,441.8 586.6,409.3",
+          "labelX": 619.1,
+          "labelY": 409.3,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-f32",
+          "roomCode": "F-32",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#c79db3",
+          "type": "polygon",
+          "points": "651.7,409.3 684.2,441.8 651.7,474.4 619.1,441.8",
+          "labelX": 651.7,
+          "labelY": 441.8,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-f33",
+          "roomCode": "F-33",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#cfbaa6",
+          "type": "polygon",
+          "points": "684.2,441.8 716.7,474.4 684.2,506.9 651.7,474.4",
+          "labelX": 684.2,
+          "labelY": 474.4,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-f34",
+          "roomCode": "F-34",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#d49772",
+          "type": "polygon",
+          "points": "716.7,474.4 749.2,506.9 716.7,539.4 684.2,506.9",
+          "labelX": 716.7,
+          "labelY": 506.9,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f3-g03",
+          "roomCode": "G-03",
+          "label": "G-03 ARYABATTA CENTER FOR COMPUTING",
+          "wing": "G Block",
+          "category": "center",
+          "color": "#8e9453",
+          "type": "polygon",
+          "points": "320,415 362,373 450,461 538,373 580,415 450,545",
+          "labelX": 450,
+          "labelY": 495,
+          "labelRotate": 0,
+          "subLabels": [
+            {
+              "text": "G-03 ARYABATTA CENTER",
+              "x": 450,
+              "y": 486
+            },
+            {
+              "text": "MARK ZUCKERBERG",
+              "x": 378,
+              "y": 416,
+              "rotate": 45
+            },
+            {
+              "text": "EDGAR F. CODD",
+              "x": 356,
+              "y": 438,
+              "rotate": 45
+            },
+            {
+              "text": "TIM BERNERS-LEE",
+              "x": 404,
+              "y": 486,
+              "rotate": 45
+            },
+            {
+              "text": "LARRY PAGE",
+              "x": 458,
+              "y": 506,
+              "rotate": -45
+            },
+            {
+              "text": "DENNIS RITCHIE",
+              "x": 515,
+              "y": 410,
+              "rotate": -45
+            },
+            {
+              "text": "JAMES GOSLING",
+              "x": 538,
+              "y": 435,
+              "rotate": -45
+            },
+            {
+              "text": "R&D CELL",
+              "x": 492,
+              "y": 472,
+              "rotate": 45
+            }
+          ]
+        }
+      ],
+      "corridorSegments": [
+        {
+          "x1": 285.1,
+          "y1": 355.6,
+          "x2": 138,
+          "y2": 502.6
+        },
+        {
+          "x1": 289.3,
+          "y1": 248.7,
+          "x2": 142.3,
+          "y2": 101.6
+        },
+        {
+          "x1": 322.9,
+          "y1": 263.4,
+          "x2": 421.9,
+          "y2": 164.4
+        },
+        {
+          "x1": 445.8,
+          "y1": 130.9,
+          "x2": 561.7,
+          "y2": 246.9
+        },
+        {
+          "x1": 613.5,
+          "y1": 245.9,
+          "x2": 760.6,
+          "y2": 98.8
+        },
+        {
+          "x1": 614.9,
+          "y1": 355.6,
+          "x2": 762,
+          "y2": 502.6
+        }
+      ]
+    },
+    {
+      "floor": 4,
+      "title": "FOURTH FLOOR PLAN",
+      "shortTitle": "4th Floor",
+      "liftNodeId": "f4-lift",
+      "stairsNodeIds": [
+        "f4-stairs-left",
+        "f4-lift"
+      ],
+      "rooms": [
+        {
+          "nodeId": "f4-ab",
+          "roomCode": "AB-04",
+          "label": "COMPUTER PROGRAMMING HALL",
+          "wing": "AB Hub",
+          "category": "lab",
+          "color": "#6e5c55",
+          "type": "path",
+          "d": "M 268 258 A 48 48 0 0 0 268 342 Z",
+          "labelX": 244,
+          "labelY": 300,
+          "labelRotate": 0
+        },
+        {
+          "nodeId": "f4-ef",
+          "roomCode": "EF-04",
+          "label": "DRAWING HALL",
+          "wing": "EF Hub",
+          "category": "lab",
+          "color": "#6e5c55",
+          "type": "path",
+          "d": "M 632 258 A 48 48 0 0 1 632 342 Z",
+          "labelX": 656,
+          "labelY": 300,
+          "labelRotate": 0
+        },
+        {
+          "nodeId": "f4-stairs-left",
+          "roomCode": "STAIRS",
+          "label": "LANDING",
+          "wing": "Transition",
+          "category": "stairs",
+          "color": "#9ca3af",
+          "type": "polygon",
+          "points": "286,256 306,236 318,248 298,268",
+          "labelX": 302,
+          "labelY": 252,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-lift",
+          "roomCode": "LIFT",
+          "label": "LIFT / STAIRS",
+          "wing": "Transition",
+          "category": "lift",
+          "color": "#d4c36a",
+          "type": "polygon",
+          "points": "566,252 578,240 590,252 578,264",
+          "labelX": 578,
+          "labelY": 252,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-a41",
+          "roomCode": "A-41",
+          "label": "IT STAFF ROOM",
+          "wing": "Aakash Block",
+          "category": "staff",
+          "color": "#a5a87a",
+          "type": "polygon",
+          "points": "280.9,376.8 248.3,409.3 280.9,441.8 313.4,409.3",
+          "labelX": 280.9,
+          "labelY": 409.3,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-a42",
+          "roomCode": "A-42",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#9ba86c",
+          "type": "polygon",
+          "points": "248.3,409.3 215.8,441.8 248.3,474.4 280.9,441.8",
+          "labelX": 248.3,
+          "labelY": 441.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-a43e43",
+          "roomCode": "A-43 (E-43)",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#798c66",
+          "type": "polygon",
+          "points": "215.8,441.8 183.3,474.4 215.8,506.9 248.3,474.4",
+          "labelX": 215.8,
+          "labelY": 474.4,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-a44e44",
+          "roomCode": "A-44 (E-44)",
+          "label": "LECTURE HALL",
+          "wing": "Aakash Block",
+          "category": "lecture",
+          "color": "#687b55",
+          "type": "polygon",
+          "points": "183.3,474.4 150.8,506.9 183.3,539.4 215.8,506.9",
+          "labelX": 183.3,
+          "labelY": 506.9,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-b41a",
+          "roomCode": "B-41(A)",
+          "label": "GENTS TOILETS",
+          "wing": "Vayu Block",
+          "category": "toilet",
+          "color": "#c2c7cc",
+          "type": "polygon",
+          "points": "285.1,227.5 268.1,210.5 300.7,178 317.6,194.9",
+          "labelX": 292.9,
+          "labelY": 202.7,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-b41b",
+          "roomCode": "B-41(B)",
+          "label": "LADIES TOILETS",
+          "wing": "Vayu Block",
+          "category": "toilet",
+          "color": "#d5d9de",
+          "type": "polygon",
+          "points": "268.1,210.5 251.2,193.5 283.7,161 300.7,178",
+          "labelX": 275.9,
+          "labelY": 185.8,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-b42",
+          "roomCode": "B-42",
+          "label": "LECTURE HALL",
+          "wing": "Vayu Block",
+          "category": "lecture",
+          "color": "#8c939c",
+          "type": "polygon",
+          "points": "251.2,193.5 218.6,161 251.2,128.5 283.7,161",
+          "labelX": 251.2,
+          "labelY": 161,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-b43",
+          "roomCode": "B-43",
+          "label": "LECTURE HALL",
+          "wing": "Vayu Block",
+          "category": "lecture",
+          "color": "#767d87",
+          "type": "polygon",
+          "points": "218.6,161 186.1,128.5 218.6,96 251.2,128.5",
+          "labelX": 218.6,
+          "labelY": 128.5,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-b44",
+          "roomCode": "B-44",
+          "label": "LECTURE HALL",
+          "wing": "Vayu Block",
+          "category": "lecture",
+          "color": "#5f6770",
+          "type": "polygon",
+          "points": "186.1,128.5 153.6,96 186.1,63.4 218.6,96",
+          "labelX": 186.1,
+          "labelY": 96,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-c41",
+          "roomCode": "C-41",
+          "label": "ELECTRICAL CIRCUITS LAB",
+          "wing": "Prudhvi Block",
+          "category": "lab",
+          "color": "#a4acb3",
+          "type": "polygon",
+          "points": "327.2,242.2 358.3,211.1 328.6,181.4 297.5,212.5",
+          "labelX": 327.9,
+          "labelY": 211.8,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-c42",
+          "roomCode": "C-42",
+          "label": "ELECTRICAL MEASUREMENTS LAB",
+          "wing": "Prudhvi Block",
+          "category": "lab",
+          "color": "#959ca3",
+          "type": "polygon",
+          "points": "358.3,211.1 389.4,180 359.7,150.3 328.6,181.4",
+          "labelX": 359,
+          "labelY": 180.7,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-c43",
+          "roomCode": "C-43",
+          "label": "CONTROL SYSTEMS LAB",
+          "wing": "Prudhvi Block",
+          "category": "lab",
+          "color": "#878e96",
+          "type": "polygon",
+          "points": "389.4,180 420.5,148.9 390.8,119.2 359.7,150.3",
+          "labelX": 390.1,
+          "labelY": 149.6,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-d41",
+          "roomCode": "D-41",
+          "label": "LECTURE HALL",
+          "wing": "Teja Block",
+          "category": "lecture",
+          "color": "#4d3538",
+          "type": "polygon",
+          "points": "467,135.2 491.7,159.9 521.4,130.2 496.7,105.5",
+          "labelX": 494.2,
+          "labelY": 132.7,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-d42",
+          "roomCode": "D-42",
+          "label": "LECTURE HALL",
+          "wing": "Teja Block",
+          "category": "lecture",
+          "color": "#785d5c",
+          "type": "polygon",
+          "points": "491.7,159.9 516.5,184.7 546.2,155 521.4,130.2",
+          "labelX": 518.9,
+          "labelY": 157.4,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-d43",
+          "roomCode": "D-43",
+          "label": "LECTURE HALL",
+          "wing": "Teja Block",
+          "category": "lecture",
+          "color": "#8c7d7c",
+          "type": "polygon",
+          "points": "516.5,184.7 541.2,209.4 570.9,179.7 546.2,155",
+          "labelX": 543.7,
+          "labelY": 182.2,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-d44",
+          "roomCode": "D-44",
+          "label": "LECTURE HALL",
+          "wing": "Teja Block",
+          "category": "lecture",
+          "color": "#a6a2a0",
+          "type": "polygon",
+          "points": "541.2,209.4 566,234.2 595.7,204.5 570.9,179.7",
+          "labelX": 568.4,
+          "labelY": 206.9,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-e41a",
+          "roomCode": "E-41(A)",
+          "label": "GENTS TOILET",
+          "wing": "Varun Block",
+          "category": "toilet",
+          "color": "#c2c7cc",
+          "type": "polygon",
+          "points": "617.7,224.6 634.7,207.7 602.2,175.1 585.2,192.1",
+          "labelX": 609.9,
+          "labelY": 199.9,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-e41b",
+          "roomCode": "E-41(B)",
+          "label": "LADIES TOILET",
+          "wing": "Varun Block",
+          "category": "toilet",
+          "color": "#d5d9de",
+          "type": "polygon",
+          "points": "634.7,207.7 651.7,190.7 619.1,158.2 602.2,175.1",
+          "labelX": 626.9,
+          "labelY": 182.9,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-e42",
+          "roomCode": "E-42",
+          "label": "LECTURE HALL",
+          "wing": "Varun Block",
+          "category": "lecture",
+          "color": "#80a3a8",
+          "type": "polygon",
+          "points": "651.7,190.7 684.2,158.2 651.7,125.6 619.1,158.2",
+          "labelX": 651.7,
+          "labelY": 158.2,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-e43",
+          "roomCode": "E-43",
+          "label": "LECTURE HALL",
+          "wing": "Varun Block",
+          "category": "lecture",
+          "color": "#6c97a3",
+          "type": "polygon",
+          "points": "684.2,158.2 716.7,125.6 684.2,93.1 651.7,125.6",
+          "labelX": 684.2,
+          "labelY": 125.6,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-e44",
+          "roomCode": "E-44",
+          "label": "CIVIL STAFF ROOM-2",
+          "wing": "Varun Block",
+          "category": "staff",
+          "color": "#548a9c",
+          "type": "polygon",
+          "points": "716.7,125.6 749.2,93.1 716.7,60.6 684.2,93.1",
+          "labelX": 716.7,
+          "labelY": 93.1,
+          "labelRotate": -45
+        },
+        {
+          "nodeId": "f4-f41",
+          "roomCode": "F-41",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#c7b9ae",
+          "type": "polygon",
+          "points": "619.1,376.8 651.7,409.3 619.1,441.8 586.6,409.3",
+          "labelX": 619.1,
+          "labelY": 409.3,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-f42",
+          "roomCode": "F-42",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#bda89b",
+          "type": "polygon",
+          "points": "651.7,409.3 684.2,441.8 651.7,474.4 619.1,441.8",
+          "labelX": 651.7,
+          "labelY": 441.8,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-f43",
+          "roomCode": "F-43",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#b89681",
+          "type": "polygon",
+          "points": "684.2,441.8 716.7,474.4 684.2,506.9 651.7,474.4",
+          "labelX": 684.2,
+          "labelY": 474.4,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-f44",
+          "roomCode": "F-44",
+          "label": "LECTURE HALL",
+          "wing": "Agni Block",
+          "category": "lecture",
+          "color": "#ba7d66",
+          "type": "polygon",
+          "points": "716.7,474.4 749.2,506.9 716.7,539.4 684.2,506.9",
+          "labelX": 716.7,
+          "labelY": 506.9,
+          "labelRotate": 45
+        },
+        {
+          "nodeId": "f4-g04",
+          "roomCode": "G-04",
+          "label": "G-04 ABDUL KALAM CENTER FOR NATIONAL BUILDING",
+          "wing": "G Block",
+          "category": "center",
+          "color": "#5b5539",
+          "type": "polygon",
+          "points": "320,415 362,373 450,461 538,373 580,415 450,545",
+          "labelX": 450,
+          "labelY": 495,
+          "labelRotate": 0,
+          "subLabels": [
+            {
+              "text": "G-04 ABDUL KALAM CENTER",
+              "x": 450,
+              "y": 486
+            },
+            {
+              "text": "BOARD ROOM",
+              "x": 525,
+              "y": 392,
+              "rotate": 45
+            },
+            {
+              "text": "MEETING HALL",
+              "x": 548,
+              "y": 414,
+              "rotate": 45
+            },
+            {
+              "text": "CABINS 1–18",
+              "x": 378,
+              "y": 446,
+              "rotate": 45
+            }
+          ]
+        }
+      ],
+      "corridorSegments": [
+        {
+          "x1": 285.1,
+          "y1": 355.6,
+          "x2": 138,
+          "y2": 502.6
+        },
+        {
+          "x1": 289.3,
+          "y1": 248.7,
+          "x2": 140.9,
+          "y2": 100.2
+        },
+        {
+          "x1": 322.9,
+          "y1": 263.4,
+          "x2": 433.2,
+          "y2": 153.1
+        },
+        {
+          "x1": 445.8,
+          "y1": 130.9,
+          "x2": 561.7,
+          "y2": 246.9
+        },
+        {
+          "x1": 613.5,
+          "y1": 245.9,
+          "x2": 762,
+          "y2": 97.4
+        },
+        {
+          "x1": 614.9,
+          "y1": 355.6,
+          "x2": 762,
+          "y2": 502.6
+        }
+      ]
+    }
+  ]
+}

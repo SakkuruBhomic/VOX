@@ -1,0 +1,270 @@
+{
+  "id": "nsrit-demo",
+  "name": "Nadimpalli Satyanarayana Raju Institute of Technology (Demo)",
+  "shortName": "NSRIT",
+  "location": "Sontyam, Visakhapatnam",
+  "defaultLanguage": "te-IN",
+  "portal": {
+    "adapter": "mock",
+    "baseUrl": "https://webprosindia.com/nsrit/",
+    "aesKey": "8701661282118308",
+    "requiresStudentPassword": false
+  },
+  "attendance": {
+    "safeThreshold": 75,
+    "warningThreshold": 65,
+    "rollFormatRegex": "^[0-9]{2}NU[A-Z0-9]{6}$",
+    "rollExample": "24NU1A0501",
+    "defaultPeriodsPerDay": 7,
+    "periodsByPrefix": {
+      "23": 7,
+      "24": 7,
+      "25": 7,
+      "26": 7
+    },
+    "branchCodeMap": {
+      "05": { "department": "CSE", "defaultSection": "CSE-A" },
+      "04": { "department": "ECE", "defaultSection": "ECE-A" }
+    },
+    "holidays": ["2026-01-14", "2026-01-15", "2026-01-26"],
+    "subjectAliases": {
+      "OS": ["os", "operating systems", "operating system"],
+      "DBMS": ["dbms", "database", "databases"],
+      "CN": ["cn", "computer networks", "networks"],
+      "DAA": ["daa", "algorithms", "design and analysis"]
+    }
+  },
+  "periodTimings": [
+    { "period": 1, "startTime": "09:15", "endTime": "10:05", "label": "P1 (09:15 - 10:05)" },
+    { "period": 2, "startTime": "10:05", "endTime": "10:55", "label": "P2 (10:05 - 10:55)" },
+    { "period": 3, "startTime": "11:05", "endTime": "11:55", "label": "P3 (11:05 - 11:55)" },
+    { "period": 4, "startTime": "11:55", "endTime": "12:45", "label": "P4 (11:55 - 12:45)" },
+    { "period": 5, "startTime": "13:30", "endTime": "14:20", "label": "P5 (13:30 - 14:20)" },
+    { "period": 6, "startTime": "14:20", "endTime": "15:10", "label": "P6 (14:20 - 15:10)" },
+    { "period": 7, "startTime": "15:10", "endTime": "16:00", "label": "P7 (15:10 - 16:00)" }
+  ],
+  "campusGraph": {
+    "nodes": [
+      { "id": "main-gate", "name": "NSRIT Entrance Gate", "teName": "మెయిన్ గేట్", "aliases": ["gate", "main gate"], "category": "gate", "coords": { "x": 100, "y": 380 } },
+      { "id": "main-block", "name": "Academic Block", "teName": "అకడమిక్ బ్లాక్", "aliases": ["academic block", "cse", "main block", "class"], "category": "academic", "coords": { "x": 360, "y": 240 } },
+      { "id": "library", "name": "Central Library", "teName": "లైబ్రరీ", "aliases": ["library", "లైబ్రరీ"], "category": "facility", "coords": { "x": 560, "y": 160 } },
+      { "id": "canteen-east", "name": "Campus Café", "teName": "క్యాంపస్ కేఫ్", "aliases": ["canteen", "cafe", "క్యాంటీన్"], "category": "canteen", "coords": { "x": 540, "y": 360 } }
+    ],
+    "edges": [
+      {
+        "from": "main-gate",
+        "to": "main-block",
+        "distanceMeters": 140,
+        "walkSeconds": 105,
+        "instructionEn": "Walk straight from the NSRIT entrance to the Academic Block.",
+        "instructionTe": "మెయిన్ గేట్ నుండి నేరుగా వెళితే అకడమిక్ బ్లాక్ వస్తుంది.",
+        "reverseInstructionEn": "Walk south from the Academic Block to the entrance gate.",
+        "reverseInstructionTe": "అకడమిక్ బ్లాక్ నుండి వెళితే మెయిన్ గేట్ వస్తుంది."
+      },
+      {
+        "from": "main-block",
+        "to": "library",
+        "distanceMeters": 90,
+        "walkSeconds": 70,
+        "instructionEn": "Take the right corridor from Academic Block to the Central Library.",
+        "instructionTe": "అకడమిక్ బ్లాక్ నుండి కుడి కారిడార్‌లో వెళితే లైబ్రరీ వస్తుంది.",
+        "reverseInstructionEn": "Walk west from the Central Library to the Academic Block.",
+        "reverseInstructionTe": "లైబ్రరీ నుండి పడమరగా వెళితే అకడమిక్ బ్లాక్ వస్తుంది."
+      },
+      {
+        "from": "main-block",
+        "to": "canteen-east",
+        "distanceMeters": 110,
+        "walkSeconds": 85,
+        "instructionEn": "Walk southeast from the Academic Block to Campus Café.",
+        "instructionTe": "అకడమిక్ బ్లాక్ నుండి ఆగ్నేయంగా నడిస్తే క్యాంపస్ కేఫ్ వస్తుంది.",
+        "reverseInstructionEn": "Walk northwest from Campus Café to the Academic Block.",
+        "reverseInstructionTe": "క్యాంపస్ కేఫ్ నుండి వాయువ్యంగా నడిస్తే అకడమిక్ బ్లాక్ వస్తుంది."
+      }
+    ]
+  },
+  "timetable": {
+    "defaultSection": "CSE-A",
+    "slots": [
+      { "day": "Mon", "period": 1, "sectionId": "CSE-A", "subject": "OS", "subjectFullName": "Operating Systems", "facultyId": "NFAC1", "faculty": "Dr. Kiran Kumar", "room": "N-201", "building": "Academic Block", "nodeId": "main-block" },
+      { "day": "Tue", "period": 2, "sectionId": "CSE-A", "subject": "DBMS", "subjectFullName": "Database Management Systems", "facultyId": "NFAC1", "faculty": "Dr. Kiran Kumar", "room": "N-203", "building": "Academic Block", "nodeId": "main-block" },
+      { "day": "Wed", "period": 3, "sectionId": "CSE-A", "subject": "CN", "subjectFullName": "Computer Networks", "facultyId": "NFAC1", "faculty": "Dr. Kiran Kumar", "room": "N-201", "building": "Academic Block", "nodeId": "main-block" },
+      { "day": "Thu", "period": 1, "sectionId": "CSE-A", "subject": "DAA", "subjectFullName": "Design & Analysis of Algorithms", "facultyId": "NFAC1", "faculty": "Dr. Kiran Kumar", "room": "N-205", "building": "Academic Block", "nodeId": "main-block" }
+    ]
+  },
+  "staffAccounts": [
+    {
+      "id": "NFAC1",
+      "password": "staff123",
+      "role": "staff",
+      "name": "Dr. Kiran Kumar",
+      "department": "CSE",
+      "subjects": ["OS", "DBMS"],
+      "sections": ["CSE-A"]
+    },
+    {
+      "id": "NCANTEEN1",
+      "password": "canteen1",
+      "role": "canteen",
+      "name": "Campus Café Manager",
+      "canteenId": "canteen-east",
+      "canteenName": "Campus Café"
+    },
+    {
+      "id": "NCANTEEN2",
+      "password": "canteen2",
+      "role": "canteen",
+      "name": "Gate Snacks Manager",
+      "canteenId": "canteen-gate",
+      "canteenName": "Gate Snacks Point"
+    },
+    {
+      "id": "NCLUB1",
+      "password": "club1",
+      "role": "club_leader",
+      "name": "Divya Sai (CodeCraft Lead)",
+      "department": "CSE",
+      "clubId": "nsrit-coding",
+      "clubName": "NSRIT CodeCraft Club"
+    },
+    {
+      "id": "NCOORD1",
+      "password": "coord1",
+      "role": "class_coordinator",
+      "name": "Dr. Kiran Kumar (Coordinator)",
+      "department": "CSE",
+      "title": "Class Coordinator (CSE-A)",
+      "sections": ["CSE-A"]
+    },
+    {
+      "id": "NHOD1",
+      "password": "hod1",
+      "role": "hod",
+      "name": "Prof. Srinivas Gupta",
+      "department": "CSE",
+      "title": "Head of Department (HOD)"
+    }
+  ],
+  "hierarchy": {
+    "workflows": [
+      {
+        "id": "technical-event",
+        "name": "Technical Event / OD Permission",
+        "steps": ["Student", "Class Coordinator", "Deputy HOD", "HOD"]
+      },
+      {
+        "id": "simple-leave",
+        "name": "Simple Leave",
+        "steps": ["Student", "Class Coordinator"]
+      }
+    ],
+    "officialRouting": {
+      "defaultChain": {
+        "coordinatorId": "NCOORD1",
+        "coordinatorName": "Dr. Kiran Kumar",
+        "deputyHODId": "NHOD1",
+        "deputyHODName": "Prof. Srinivas Gupta",
+        "hodId": "NHOD1",
+        "hodName": "Prof. Srinivas Gupta"
+      }
+    },
+    "seedRequests": [
+      {
+        "id": "IAN-NSRIT-001",
+        "title": "Coding Contest On-Duty Permission",
+        "studentName": "A. Karthik",
+        "studentRollNo": "24NU1A0501",
+        "studentDepartment": "CSE",
+        "studentSection": "CSE-A",
+        "submitterRole": "student",
+        "category": "Hackathon & Coding Competition",
+        "description": "Requesting permission for inter-college coding contest.",
+        "aiSummary": "Inter-college coding contest OD request.",
+        "generatedLetter": "Requesting Class Coordinator and HOD approval for inter-college coding contest.",
+        "status": "Submitted",
+        "currentStageIndex": 1,
+        "workflow": ["Student", "Class Coordinator", "Deputy HOD", "HOD"],
+        "urgency": "Medium",
+        "assignedCoordinatorId": "NCOORD1",
+        "assignedCoordinatorName": "Dr. Kiran Kumar",
+        "assignedDeputyHODId": "NHOD1",
+        "assignedDeputyHODName": "Prof. Srinivas Gupta",
+        "assignedHODId": "NHOD1",
+        "assignedHODName": "Prof. Srinivas Gupta",
+        "comments": [],
+        "timeline": [
+          { "label": "Student Submitted", "timestamp": "2026-12-29T09:00:00.000Z", "completed": true },
+          { "label": "Class Coordinator Review", "timestamp": "", "completed": false },
+          { "label": "Deputy HOD Review", "timestamp": "", "completed": false },
+          { "label": "HOD Review", "timestamp": "", "completed": false }
+        ],
+        "auditLog": [
+          { "actor": "A. Karthik", "role": "student", "action": "Submitted", "timestamp": "2026-12-29T09:00:00.000Z" }
+        ],
+        "createdAt": "2026-12-29T09:00:00.000Z",
+        "updatedAt": "2026-12-29T09:00:00.000Z"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "id": "nsrit-coding",
+      "name": "NSRIT CodeCraft Club",
+      "teName": "ఎన్ఎస్ఆర్ఐటీ కోడ్‌క్రాఫ్ట్ క్లబ్",
+      "aliases": ["coding club", "codecraft", "coding", "ai club"],
+      "category": "Technical",
+      "leaderId": "NCLUB1",
+      "leaderName": "Divya Sai",
+      "meetingDay": "Wednesday",
+      "meetingTime": "15:30",
+      "room": "N-201",
+      "nodeId": "main-block",
+      "pitchEn": "NSRIT CodeCraft Club runs weekly coding contests, web dev workshops, and AI study jams in the Academic Block.",
+      "pitchTe": "NSRIT CodeCraft Club లో ప్రతి బుధవారం coding contests మరియు AI workshops జరుగుతాయి.",
+      "highlights": ["Weekly Coding Contests", "Open Source Projects"],
+      "joinOpen": true
+    },
+    {
+      "id": "nsrit-robotics",
+      "name": "NSRIT Tinkerers & Robotics Club",
+      "teName": "ఎన్ఎస్ఆర్ఐటీ రోబోటిక్స్ క్లబ్",
+      "aliases": ["robotics", "tinkerers", "hardware"],
+      "category": "Robotics",
+      "leaderId": "NFAC1",
+      "leaderName": "Rohan Kumar",
+      "meetingDay": "Friday",
+      "meetingTime": "15:30",
+      "room": "N-205",
+      "nodeId": "main-block",
+      "pitchEn": "NSRIT Tinkerers & Robotics Club builds IoT projects, drones, and robotics prototypes.",
+      "pitchTe": "NSRIT Robotics Club లో IoT మరియు robotics projects చేస్తాము.",
+      "highlights": ["IoT Lab", "Drone Builds"],
+      "joinOpen": true
+    }
+  ],
+  "canteens": [
+    { "id": "canteen-east", "name": "Campus Café", "teName": "క్యాంపస్ కేఫ్", "nodeId": "canteen-east" },
+    { "id": "canteen-gate", "name": "Gate Snacks Point", "teName": "గేట్ స్నాక్స్", "nodeId": "main-gate" }
+  ],
+  "seedCanteenMenu": [
+    { "id": "ne-biryani", "canteenId": "canteen-east", "itemName": "Chicken Biryani", "aliases": ["biryani"], "price": 110, "available": true, "category": "Meals" },
+    { "id": "ng-biryani", "canteenId": "canteen-gate", "itemName": "Chicken Biryani", "aliases": ["biryani"], "price": 125, "available": true, "category": "Meals" },
+    { "id": "ne-dosa", "canteenId": "canteen-east", "itemName": "Masala Dosa", "aliases": ["dosa"], "price": 35, "available": true, "category": "Tiffin" }
+  ],
+  "demoCredentials": {
+    "studentRoll": "24NU1A0501",
+    "staffId": "NFAC1",
+    "staffPassword": "staff123",
+    "canteenAccounts": [
+      { "id": "NCANTEEN1", "password": "canteen1", "label": "Campus Café" },
+      { "id": "NCANTEEN2", "password": "canteen2", "label": "Gate Snacks Point" }
+    ],
+    "clubAccounts": [
+      { "id": "NCLUB1", "password": "club1", "label": "Club Leader: CodeCraft (NCLUB1)" }
+    ],
+    "hierarchyAccounts": [
+      { "id": "NCOORD1", "password": "coord1", "label": "Coordinator (NCOORD1)", "role": "class_coordinator" },
+      { "id": "NHOD1", "password": "hod1", "label": "HOD (NHOD1)", "role": "hod" }
+    ]
+  }
+}

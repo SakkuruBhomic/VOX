@@ -1,0 +1,671 @@
+{
+  "id": "viit",
+  "name": "Vignan's Institute of Information Technology",
+  "shortName": "VIIT",
+  "location": "Duvvada, Visakhapatnam",
+  "defaultLanguage": "te-IN",
+  "portal": {
+    "adapter": "webpros-staff-ajax",
+    "baseUrl": "https://webprosindia.com/vignanit",
+    "aesKey": "8701661282118308",
+    "envCredentialPrefix": "WEBPROS",
+    "requiresStudentPassword": false
+  },
+  "attendance": {
+    "safeThreshold": 75,
+    "warningThreshold": 65,
+    "rollFormatRegex": "^[0-9]{2}[A-Z][0-9]{2}[A-Z][0-9]{2}[A-Z0-9]{2}$",
+    "rollExample": "26L31A05DJ",
+    "defaultPeriodsPerDay": 8,
+    "periodsByPrefix": {
+      "23": 7,
+      "24": 7,
+      "25": 7,
+      "26": 8
+    },
+    "branchCodeMap": {
+      "01": { "department": "CIVIL", "defaultSection": "CIVIL-A" },
+      "02": { "department": "EEE", "defaultSection": "EEE-A" },
+      "03": { "department": "MECH", "defaultSection": "MECH-A" },
+      "04": { "department": "ECE", "defaultSection": "ECE-A" },
+      "05": { "department": "CSE", "defaultSection": "CSE-A" },
+      "12": { "department": "IT", "defaultSection": "IT-A" },
+      "42": { "department": "AIML", "defaultSection": "AIML-A" },
+      "44": { "department": "DS", "defaultSection": "DS-A" }
+    },
+    "holidays": [
+      "2026-01-01",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16",
+      "2026-01-26",
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-26"
+    ],
+    "subjectAliases": {
+      "LAC": ["lac", "linear algebra", "calculus", "maths", "math", "mathematics", "m1"],
+      "Adv.Ch": ["adv ch", "adv.ch", "chemistry", "chem", "advanced chemistry"],
+      "CTC": ["ctc", "english", "communication", "technical communication"],
+      "CP": ["cp", "c programming", "programming", "c language", "c lang"],
+      "AI TOOLS": ["ai tools", "ai", "artificial intelligence"],
+      "DLD": ["dld", "digital logic", "digital design", "logic design"],
+      "CP LAB": ["cp lab", "c lab", "programming lab"],
+      "MAKERS LAB": ["makers", "makers lab", "maker lab"],
+      "ETC LAB": ["etc", "etc lab", "workshop"],
+      "ES": ["es", "evs", "environmental", "environmental science"],
+      "WEEKLY TES": ["weekly test", "weekly tes", "test"],
+      "COUN": ["coun", "counselling", "counseling"],
+      "Sports": ["sports", "games", "pt"],
+      "LIBRARY": ["library", "lib"]
+    }
+  },
+  "periodTimings": [
+    { "period": 1, "startTime": "09:00", "endTime": "09:50", "label": "P1 (09:00 - 09:50)" },
+    { "period": 2, "startTime": "09:50", "endTime": "10:40", "label": "P2 (09:50 - 10:40)" },
+    { "period": 3, "startTime": "10:50", "endTime": "11:40", "label": "P3 (10:50 - 11:40)" },
+    { "period": 4, "startTime": "11:40", "endTime": "12:30", "label": "P4 (11:40 - 12:30)" },
+    { "period": 5, "startTime": "13:20", "endTime": "14:10", "label": "P5 (13:20 - 14:10)" },
+    { "period": 6, "startTime": "14:10", "endTime": "15:00", "label": "P6 (14:10 - 15:00)" },
+    { "period": 7, "startTime": "15:00", "endTime": "15:50", "label": "P7 (15:00 - 15:50)" },
+    { "period": 8, "startTime": "15:50", "endTime": "16:40", "label": "P8 (15:50 - 16:40)" }
+  ],
+  "campusGraph": {
+    "nodes": [
+      {
+        "id": "main-gate",
+        "name": "Main Gate",
+        "teName": "మెయిన్ గేట్",
+        "aliases": ["main gate", "gate", "entrance", "మెయిన్ గేట్", "గేట్"],
+        "category": "gate",
+        "floor": 0,
+        "coords": { "x": 80, "y": 400 }
+      },
+      {
+        "id": "admin-block",
+        "name": "Admin Block (Dharitri)",
+        "teName": "అడ్మిన్ బ్లాక్",
+        "aliases": ["admin", "admin block", "dharitri", "principal office", "office", "అడ్మిన్ బ్లాక్"],
+        "category": "admin",
+        "floor": 0,
+        "floorInfo": "Ground Floor",
+        "coords": { "x": 220, "y": 310 }
+      },
+      {
+        "id": "academic-lobby",
+        "name": "Main Academic Building (Ground Lobby / Lift)",
+        "teName": "మెయిన్ బిల్డింగ్ లాబీ",
+        "aliases": ["academic building", "main building", "ground floor", "lobby", "block a", "a block", "cse block", "b block", "c block", "vayu", "aakash", "prudhvi", "teja", "varun", "agni"],
+        "category": "academic",
+        "floor": 0,
+        "floorInfo": "Ground Floor • Connects to 2nd, 3rd & 4th Floors",
+        "coords": { "x": 420, "y": 270 }
+      },
+      {
+        "id": "auditorium",
+        "name": "Vignan Auditorium & Seminar Hall",
+        "teName": "ఆడిటోరియం / సెమినార్ హాల్",
+        "aliases": ["auditorium", "seminar hall", "audi", "akc", "ఆడిటోరియం", "సెమినార్ హాల్"],
+        "category": "facility",
+        "floor": 0,
+        "coords": { "x": 220, "y": 150 }
+      },
+      {
+        "id": "main-canteen",
+        "name": "Annapurna Main Canteen",
+        "teName": "మెయిన్ క్యాంటీన్",
+        "aliases": ["canteen", "main canteen", "annapurna", "mess", "క్యాంటీన్", "మెయిన్ క్యాంటీన్"],
+        "category": "canteen",
+        "floor": 0,
+        "coords": { "x": 420, "y": 410 }
+      },
+      {
+        "id": "mini-canteen",
+        "name": "Mini Canteen & Food Court",
+        "teName": "మినీ క్యాంటీన్",
+        "aliases": ["mini canteen", "food court", "nescafe", "tea stall", "మినీ క్యాంటీన్"],
+        "category": "canteen",
+        "floor": 0,
+        "coords": { "x": 660, "y": 370 }
+      },
+      {
+        "id": "sports-complex",
+        "name": "Sports Ground & Basketball Court",
+        "teName": "స్పోర్ట్స్ గ్రౌండ్",
+        "aliases": ["sports", "ground", "cricket ground", "basketball", "sports complex", "గ్రౌండ్"],
+        "category": "sports",
+        "floor": 0,
+        "coords": { "x": 690, "y": 140 }
+      }
+    ],
+    "edges": [
+      {
+        "from": "main-gate",
+        "to": "admin-block",
+        "distanceMeters": 120,
+        "walkSeconds": 90,
+        "instructionEn": "Walk straight from the Main Gate to the Admin Block.",
+        "instructionTe": "Main Gate నుండి నేరుగా నడిస్తే Admin Block వస్తుంది.",
+        "reverseInstructionEn": "Walk straight from the Admin Block down to the Main Gate.",
+        "reverseInstructionTe": "Admin Block నుండి నేరుగా నడిస్తే Main Gate వస్తుంది."
+      },
+      {
+        "from": "admin-block",
+        "to": "auditorium",
+        "distanceMeters": 90,
+        "walkSeconds": 70,
+        "instructionEn": "Take the left walkway from Admin Block to Vignan Auditorium.",
+        "instructionTe": "Admin Block నుండి ఎడమ వైపు దారిలో వెళితే Auditorium వస్తుంది.",
+        "reverseInstructionEn": "Walk south from Vignan Auditorium back to Admin Block.",
+        "reverseInstructionTe": "Auditorium నుండి దక్షిణంగా వెళితే Admin Block వస్తుంది."
+      },
+      {
+        "from": "admin-block",
+        "to": "academic-lobby",
+        "distanceMeters": 110,
+        "walkSeconds": 85,
+        "instructionEn": "Walk straight across the courtyard from Admin Block to the Main Academic Building Lobby.",
+        "instructionTe": "Admin Block నుండి నేరుగా ముందుకెళితే Main Academic Building Lobby వస్తుంది.",
+        "reverseInstructionEn": "Exit the Main Academic Building Lobby and walk west to Admin Block.",
+        "reverseInstructionTe": "Main Academic Building Lobby నుండి బయటకు వెళితే Admin Block వస్తుంది."
+      },
+      {
+        "from": "auditorium",
+        "to": "academic-lobby",
+        "distanceMeters": 100,
+        "walkSeconds": 80,
+        "instructionEn": "Walk from Vignan Auditorium into the Main Academic Building Lobby.",
+        "instructionTe": "Auditorium నుండి Main Academic Building Lobby లోకి వెళ్ళండి.",
+        "reverseInstructionEn": "Exit the Main Academic Building Lobby toward Vignan Auditorium.",
+        "reverseInstructionTe": "Main Academic Building Lobby నుండి Auditorium వైపు వెళ్ళండి."
+      },
+      {
+        "from": "academic-lobby",
+        "to": "main-canteen",
+        "distanceMeters": 85,
+        "walkSeconds": 65,
+        "instructionEn": "Exit the Main Academic Building south steps to reach Annapurna Main Canteen.",
+        "instructionTe": "Main Building దక్షిణ మెట్ల దిగి వెళితే Annapurna Main Canteen వస్తుంది.",
+        "reverseInstructionEn": "Walk north from Annapurna Main Canteen into the Main Academic Building Lobby.",
+        "reverseInstructionTe": "Main Canteen నుండి ఉత్తరంగా నడిస్తే Main Academic Building Lobby వస్తుంది."
+      },
+      {
+        "from": "academic-lobby",
+        "to": "mini-canteen",
+        "distanceMeters": 120,
+        "walkSeconds": 95,
+        "instructionEn": "Take the east exit from the Main Academic Building to reach Mini Canteen.",
+        "instructionTe": "Main Building తూర్పు వైపు నుండి వెళితే Mini Canteen వస్తుంది.",
+        "reverseInstructionEn": "Walk from Mini Canteen into the Main Academic Building Lobby.",
+        "reverseInstructionTe": "Mini Canteen నుండి Main Academic Building Lobby లోకి వెళ్ళండి."
+      },
+      {
+        "from": "main-canteen",
+        "to": "mini-canteen",
+        "distanceMeters": 140,
+        "walkSeconds": 105,
+        "instructionEn": "Follow the southern path east from Main Canteen to Mini Canteen.",
+        "instructionTe": "Main Canteen నుండి తూర్పు వైపు దారిలో వెళితే Mini Canteen వస్తుంది.",
+        "reverseInstructionEn": "Walk west along the southern path from Mini Canteen to Main Canteen.",
+        "reverseInstructionTe": "Mini Canteen నుండి పడమర వైపు వెళితే Main Canteen వస్తుంది."
+      },
+      {
+        "from": "academic-lobby",
+        "to": "sports-complex",
+        "distanceMeters": 150,
+        "walkSeconds": 115,
+        "instructionEn": "Walk out the northeast exit past Varun wing to the Sports Ground.",
+        "instructionTe": "Main Building ఈశాన్య ద్వారం నుండి వెళితే Sports Ground వస్తుంది.",
+        "reverseInstructionEn": "Walk from the Sports Ground back into the Main Academic Building Lobby.",
+        "reverseInstructionTe": "Sports Ground నుండి Main Academic Building Lobby లోకి వెళ్ళండి."
+      }
+    ]
+  },
+  "timetable": {
+    "defaultSection": "CSE-A",
+    "slots": [
+      { "day": "Mon", "period": 1, "sectionId": "CSE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Mon", "period": 2, "sectionId": "CSE-A", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Mon", "period": 3, "sectionId": "CSE-A", "subject": "DLD", "subjectFullName": "Digital Logic Design", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "D-23", "building": "2nd Floor, Teja Block (DSP Lab)", "nodeId": "f2-d23" },
+      { "day": "Mon", "period": 4, "sectionId": "CSE-A", "subject": "Adv.Ch", "subjectFullName": "Advanced Chemistry", "facultyId": "FAC104", "faculty": "Dr. Padma Priya", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Mon", "period": 5, "sectionId": "CSE-A", "subject": "CP LAB", "subjectFullName": "C Programming Lab", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "AB-04", "building": "4th Floor, AB-04 CP Hall", "nodeId": "f4-ab" },
+      { "day": "Mon", "period": 6, "sectionId": "CSE-A", "subject": "CP LAB", "subjectFullName": "C Programming Lab", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "AB-04", "building": "4th Floor, AB-04 CP Hall", "nodeId": "f4-ab" },
+      { "day": "Mon", "period": 7, "sectionId": "CSE-A", "subject": "CTC", "subjectFullName": "Communication & Technical Skills", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "A-24", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a24" },
+      { "day": "Mon", "period": 8, "sectionId": "CSE-A", "subject": "LIBRARY", "subjectFullName": "Central Library Hour", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "G-02", "building": "2nd Floor, G Block (Library)", "nodeId": "f2-g02" },
+
+      { "day": "Tue", "period": 1, "sectionId": "CSE-A", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Tue", "period": 2, "sectionId": "CSE-A", "subject": "DLD", "subjectFullName": "Digital Logic Design", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "D-32", "building": "3rd Floor, Teja Block", "nodeId": "f3-d32" },
+      { "day": "Tue", "period": 3, "sectionId": "CSE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Tue", "period": 4, "sectionId": "CSE-A", "subject": "AI TOOLS", "subjectFullName": "AI Productivity Tools", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "G-03", "building": "3rd Floor, G Block (Aryabatta Center)", "nodeId": "f3-g03" },
+      { "day": "Tue", "period": 5, "sectionId": "CSE-A", "subject": "Adv.Ch", "subjectFullName": "Advanced Chemistry", "facultyId": "FAC104", "faculty": "Dr. Padma Priya", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Tue", "period": 6, "sectionId": "CSE-A", "subject": "MAKERS LAB", "subjectFullName": "Makers Innovation Lab", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "B-31", "building": "3rd Floor, Vayu Block", "nodeId": "f3-b31" },
+      { "day": "Tue", "period": 7, "sectionId": "CSE-A", "subject": "MAKERS LAB", "subjectFullName": "Makers Innovation Lab", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "B-31", "building": "3rd Floor, Vayu Block", "nodeId": "f3-b31" },
+      { "day": "Tue", "period": 8, "sectionId": "CSE-A", "subject": "Sports", "subjectFullName": "Physical Education & Sports", "facultyId": "FAC106", "faculty": "Mr. Venkat Coach", "room": "Ground", "building": "Sports Ground", "nodeId": "sports-complex" },
+
+      { "day": "Wed", "period": 1, "sectionId": "CSE-A", "subject": "DLD", "subjectFullName": "Digital Logic Design", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "D-33", "building": "3rd Floor, Teja Block", "nodeId": "f3-d33" },
+      { "day": "Wed", "period": 2, "sectionId": "CSE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Wed", "period": 3, "sectionId": "CSE-A", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Wed", "period": 4, "sectionId": "CSE-A", "subject": "ES", "subjectFullName": "Environmental Science", "facultyId": "FAC104", "faculty": "Dr. Padma Priya", "room": "E-23", "building": "2nd Floor, Varun Block", "nodeId": "f2-e23" },
+      { "day": "Wed", "period": 5, "sectionId": "CSE-A", "subject": "ETC LAB", "subjectFullName": "Engineering Workshop Lab", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "C-41", "building": "4th Floor, Prudhvi Block", "nodeId": "f4-c41" },
+      { "day": "Wed", "period": 6, "sectionId": "CSE-A", "subject": "ETC LAB", "subjectFullName": "Engineering Workshop Lab", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "C-41", "building": "4th Floor, Prudhvi Block", "nodeId": "f4-c41" },
+      { "day": "Wed", "period": 7, "sectionId": "CSE-A", "subject": "CTC", "subjectFullName": "Communication & Technical Skills", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "A-24", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a24" },
+      { "day": "Wed", "period": 8, "sectionId": "CSE-A", "subject": "COUN", "subjectFullName": "Student Mentoring & Counselling", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-21", "building": "2nd Floor, Aakash Block (CSE Staff Room)", "nodeId": "f2-a21" },
+
+      { "day": "Thu", "period": 1, "sectionId": "CSE-A", "subject": "Adv.Ch", "subjectFullName": "Advanced Chemistry", "facultyId": "FAC104", "faculty": "Dr. Padma Priya", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Thu", "period": 2, "sectionId": "CSE-A", "subject": "AI TOOLS", "subjectFullName": "AI Productivity Tools", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "G-03", "building": "3rd Floor, G Block (Aryabatta Center)", "nodeId": "f3-g03" },
+      { "day": "Thu", "period": 3, "sectionId": "CSE-A", "subject": "DLD", "subjectFullName": "Digital Logic Design", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "D-34", "building": "3rd Floor, Teja Block", "nodeId": "f3-d34" },
+      { "day": "Thu", "period": 4, "sectionId": "CSE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Thu", "period": 5, "sectionId": "CSE-A", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Thu", "period": 6, "sectionId": "CSE-A", "subject": "CTC", "subjectFullName": "Communication & Technical Skills", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "A-24", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a24" },
+      { "day": "Thu", "period": 7, "sectionId": "CSE-A", "subject": "ES", "subjectFullName": "Environmental Science", "facultyId": "FAC104", "faculty": "Dr. Padma Priya", "room": "E-23", "building": "2nd Floor, Varun Block", "nodeId": "f2-e23" },
+      { "day": "Thu", "period": 8, "sectionId": "CSE-A", "subject": "LIBRARY", "subjectFullName": "Central Library Hour", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "G-02", "building": "2nd Floor, G Block (Library)", "nodeId": "f2-g02" },
+
+      { "day": "Fri", "period": 1, "sectionId": "CSE-A", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Fri", "period": 2, "sectionId": "CSE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Fri", "period": 3, "sectionId": "CSE-A", "subject": "Adv.Ch", "subjectFullName": "Advanced Chemistry", "facultyId": "FAC104", "faculty": "Dr. Padma Priya", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Fri", "period": 4, "sectionId": "CSE-A", "subject": "DLD", "subjectFullName": "Digital Logic Design", "facultyId": "FAC103", "faculty": "Dr. Srinivas Rao", "room": "D-22", "building": "2nd Floor, Teja Block", "nodeId": "f2-d22" },
+      { "day": "Fri", "period": 5, "sectionId": "CSE-A", "subject": "CP LAB", "subjectFullName": "C Programming Lab", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "AB-04", "building": "4th Floor, AB-04 CP Hall", "nodeId": "f4-ab" },
+      { "day": "Fri", "period": 6, "sectionId": "CSE-A", "subject": "CP LAB", "subjectFullName": "C Programming Lab", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "AB-04", "building": "4th Floor, AB-04 CP Hall", "nodeId": "f4-ab" },
+      { "day": "Fri", "period": 7, "sectionId": "CSE-A", "subject": "WEEKLY TES", "subjectFullName": "Weekly Assessment Test", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "AB-03", "building": "3rd Floor, AB-03 Lecture Hall", "nodeId": "f3-ab" },
+      { "day": "Fri", "period": 8, "sectionId": "CSE-A", "subject": "Sports", "subjectFullName": "Physical Education & Sports", "facultyId": "FAC106", "faculty": "Mr. Venkat Coach", "room": "Ground", "building": "Sports Ground", "nodeId": "sports-complex" },
+
+      { "day": "Sat", "period": 1, "sectionId": "CSE-A", "subject": "AI TOOLS", "subjectFullName": "AI Productivity Tools", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "G-03", "building": "3rd Floor, G Block (Aryabatta Center)", "nodeId": "f3-g03" },
+      { "day": "Sat", "period": 2, "sectionId": "CSE-A", "subject": "CTC", "subjectFullName": "Communication & Technical Skills", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "A-24", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a24" },
+      { "day": "Sat", "period": 3, "sectionId": "CSE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "A-23", "building": "2nd Floor, Aakash Block", "nodeId": "f2-a23" },
+      { "day": "Sat", "period": 4, "sectionId": "CSE-A", "subject": "ES", "subjectFullName": "Environmental Science", "facultyId": "FAC104", "faculty": "Dr. Padma Priya", "room": "EF-04", "building": "4th Floor, EF-04 Drawing Hall", "nodeId": "f4-ef" },
+      { "day": "Sat", "period": 5, "sectionId": "CSE-A", "subject": "CRT-STEP", "subjectFullName": "Campus Recruitment Training", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "Audi-1", "building": "Vignan Auditorium", "nodeId": "auditorium" },
+      { "day": "Sat", "period": 6, "sectionId": "CSE-A", "subject": "CRT-STEP", "subjectFullName": "Campus Recruitment Training", "facultyId": "FAC105", "faculty": "Ms. Anitha Sharma", "room": "Audi-1", "building": "Vignan Auditorium", "nodeId": "auditorium" },
+
+      { "day": "Mon", "period": 4, "sectionId": "CSE-B", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-32", "building": "3rd Floor, Aakash Block", "nodeId": "f3-a32" },
+      { "day": "Tue", "period": 3, "sectionId": "CSE-B", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-32", "building": "3rd Floor, Aakash Block", "nodeId": "f3-a32" },
+      { "day": "Tue", "period": 6, "sectionId": "IT-A", "subject": "AI TOOLS", "subjectFullName": "AI Productivity Tools", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-42", "building": "4th Floor, Aakash Block", "nodeId": "f4-a42" },
+      { "day": "Wed", "period": 1, "sectionId": "CSE-B", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-32", "building": "3rd Floor, Aakash Block", "nodeId": "f3-a32" },
+      { "day": "Thu", "period": 3, "sectionId": "IT-A", "subject": "AI TOOLS", "subjectFullName": "AI Productivity Tools", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-42", "building": "4th Floor, Aakash Block", "nodeId": "f4-a42" },
+      { "day": "Fri", "period": 4, "sectionId": "CSE-B", "subject": "CP", "subjectFullName": "C Programming", "facultyId": "FAC101", "faculty": "Prof. Ramesh Naidu", "room": "A-32", "building": "3rd Floor, Aakash Block", "nodeId": "f3-a32" },
+
+      { "day": "Mon", "period": 3, "sectionId": "IT-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "A-42", "building": "4th Floor, Aakash Block", "nodeId": "f4-a42" },
+      { "day": "Tue", "period": 5, "sectionId": "ECE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "D-42", "building": "4th Floor, Teja Block", "nodeId": "f4-d42" },
+      { "day": "Thu", "period": 1, "sectionId": "ECE-A", "subject": "LAC", "subjectFullName": "Linear Algebra & Calculus", "facultyId": "FAC102", "faculty": "Dr. Lakshmi Devi", "room": "D-42", "building": "4th Floor, Teja Block", "nodeId": "f4-d42" }
+    ]
+  },
+  "staffAccounts": [
+    {
+      "id": "FAC101",
+      "password": "staff123",
+      "role": "staff",
+      "name": "Prof. Ramesh Naidu",
+      "department": "CSE",
+      "subjects": ["CP", "CP LAB", "AI TOOLS"],
+      "sections": ["CSE-A", "CSE-B", "IT-A"]
+    },
+    {
+      "id": "FAC102",
+      "password": "staff123",
+      "role": "staff",
+      "name": "Dr. Lakshmi Devi",
+      "department": "Mathematics & CSE",
+      "subjects": ["LAC", "WEEKLY TES"],
+      "sections": ["CSE-A", "IT-A", "ECE-A"]
+    },
+    {
+      "id": "CANTEEN1",
+      "password": "canteen1",
+      "role": "canteen",
+      "name": "Annapurna Canteen Manager",
+      "canteenId": "canteen-main",
+      "canteenName": "Annapurna Main Canteen"
+    },
+    {
+      "id": "CANTEEN2",
+      "password": "canteen2",
+      "role": "canteen",
+      "name": "Mini Canteen Manager",
+      "canteenId": "canteen-mini",
+      "canteenName": "Mini Canteen & Food Court"
+    },
+    {
+      "id": "CLUB1",
+      "password": "club1",
+      "role": "club_leader",
+      "name": "Arjun Verma (Coding Club Lead)",
+      "department": "CSE",
+      "clubId": "coding-club",
+      "clubName": "VIIT Coding & AI Club"
+    },
+    {
+      "id": "CLUB2",
+      "password": "club2",
+      "role": "club_leader",
+      "name": "Keerthi Reddy (Robotics Lead)",
+      "department": "ECE",
+      "clubId": "robotics-club",
+      "clubName": "Vignan Robotics & IoT Club"
+    },
+    {
+      "id": "COORD_CSE",
+      "password": "coord1",
+      "role": "class_coordinator",
+      "name": "Prof. Ramesh Naidu (Coordinator)",
+      "department": "CSE",
+      "title": "Class Coordinator (CSE-A)",
+      "sections": ["CSE-A", "CSE-B"]
+    },
+    {
+      "id": "DHOD_CSE",
+      "password": "dhod1",
+      "role": "deputy_hod",
+      "name": "Dr. Meenakshi Sundaram",
+      "department": "CSE",
+      "title": "Deputy HOD (CSE)"
+    },
+    {
+      "id": "HOD_CSE",
+      "password": "hod1",
+      "role": "hod",
+      "name": "Dr. A. P. Jayaram",
+      "department": "CSE",
+      "title": "Head of Department (HOD)"
+    },
+    {
+      "id": "DEAN1",
+      "password": "admin1",
+      "role": "admin",
+      "name": "Academic Dean Office",
+      "department": "Administration",
+      "title": "Institutional Dean / Admin"
+    }
+  ],
+  "hierarchy": {
+    "workflows": [
+      {
+        "id": "technical-event",
+        "name": "Technical Event / Hackathon / OD",
+        "description": "Multi-tier review for Hackathons, Workshops, OD leaves, and Club Events",
+        "steps": ["Student", "Class Coordinator", "Deputy HOD", "HOD"]
+      },
+      {
+        "id": "simple-leave",
+        "name": "Medical / Short Leave",
+        "description": "Fast-track section approval handled directly by Class Coordinator",
+        "steps": ["Student", "Class Coordinator"]
+      },
+      {
+        "id": "large-event",
+        "name": "Large Campus Event",
+        "description": "Full institutional review including Admin oversight",
+        "steps": ["Student", "Class Coordinator", "Deputy HOD", "HOD", "Admin"]
+      }
+    ],
+    "officialRouting": {
+      "bySection": {
+        "CSE-A": {
+          "coordinatorId": "COORD_CSE",
+          "coordinatorName": "Prof. Ramesh Naidu",
+          "deputyHODId": "DHOD_CSE",
+          "deputyHODName": "Dr. Meenakshi Sundaram",
+          "hodId": "HOD_CSE",
+          "hodName": "Dr. A. P. Jayaram"
+        },
+        "CSE-B": {
+          "coordinatorId": "COORD_CSE",
+          "coordinatorName": "Prof. Ramesh Naidu",
+          "deputyHODId": "DHOD_CSE",
+          "deputyHODName": "Dr. Meenakshi Sundaram",
+          "hodId": "HOD_CSE",
+          "hodName": "Dr. A. P. Jayaram"
+        }
+      },
+      "defaultChain": {
+        "coordinatorId": "COORD_CSE",
+        "coordinatorName": "Prof. Ramesh Naidu",
+        "deputyHODId": "DHOD_CSE",
+        "deputyHODName": "Dr. Meenakshi Sundaram",
+        "hodId": "HOD_CSE",
+        "hodName": "Dr. A. P. Jayaram"
+      }
+    },
+    "seedRequests": [
+      {
+        "id": "IAN-VIIT-001",
+        "title": "Smart India Hackathon On-Duty Leave",
+        "studentName": "SAKKURU BHOMIC",
+        "studentRollNo": "26L31A05DJ",
+        "studentDepartment": "CSE",
+        "studentSection": "CSE-A",
+        "submitterRole": "student",
+        "category": "Hackathon & Coding Competition",
+        "description": "Requesting 3 days On-Duty permission to participate in National AI Hackathon at G-03 Aryabatta Center & Finals, needing projector setup.",
+        "aiSummary": "Hackathon OD permission for 26L31A05DJ routed through Class Coordinator -> Deputy HOD -> HOD.",
+        "generatedLetter": "To Prof. Ramesh Naidu, Class Coordinator (CSE-A), VIIT. Requesting On-Duty permission to participate in National AI Hackathon.",
+        "status": "Waiting for Deputy HOD",
+        "currentStageIndex": 2,
+        "workflow": ["Student", "Class Coordinator", "Deputy HOD", "HOD"],
+        "urgency": "High",
+        "extractedData": { "Category": "Hackathon & Coding Competition", "Venue": "G-03 ARYABATTA CENTER", "Schedule": "3 Days" },
+        "assignedCoordinatorId": "COORD_CSE",
+        "assignedCoordinatorName": "Prof. Ramesh Naidu",
+        "assignedDeputyHODId": "DHOD_CSE",
+        "assignedDeputyHODName": "Dr. Meenakshi Sundaram",
+        "assignedHODId": "HOD_CSE",
+        "assignedHODName": "Dr. A. P. Jayaram",
+        "comments": [
+          { "author": "Prof. Ramesh Naidu (Coordinator)", "role": "class_coordinator", "text": "Attendance above 90%, forwarded to Deputy HOD for multi-day OD approval.", "timestamp": "2026-12-29T09:15:00.000Z" }
+        ],
+        "timeline": [
+          { "label": "Student Submitted", "timestamp": "2026-12-29T08:45:00.000Z", "completed": true },
+          { "label": "Class Coordinator Forwarded", "timestamp": "2026-12-29T09:15:00.000Z", "completed": true },
+          { "label": "Deputy HOD Review", "timestamp": "", "completed": false },
+          { "label": "HOD Review", "timestamp": "", "completed": false }
+        ],
+        "auditLog": [
+          { "actor": "SAKKURU BHOMIC", "role": "student", "action": "Submitted", "remark": "Submitted hackathon OD request", "timestamp": "2026-12-29T08:45:00.000Z" },
+          { "actor": "Prof. Ramesh Naidu (Coordinator)", "role": "class_coordinator", "action": "Forwarded", "remark": "Forwarded to Deputy HOD", "timestamp": "2026-12-29T09:15:00.000Z" }
+        ],
+        "createdAt": "2026-12-29T08:45:00.000Z",
+        "updatedAt": "2026-12-29T09:15:00.000Z"
+      },
+      {
+        "id": "IAN-VIIT-002",
+        "title": "AI Workshop Venue Sanction (G-03)",
+        "studentName": "Arjun Verma",
+        "studentRollNo": "CLUB1",
+        "studentDepartment": "CSE",
+        "studentSection": "CSE-A",
+        "submitterRole": "club_leader",
+        "category": "Club Event & Venue Booking",
+        "description": "Booking G-03 Aryabatta Center this Friday 4 PM for VIIT Coding & AI Club Hackathon prep workshop for 90 students.",
+        "aiSummary": "Club event venue sanction for G-03 with 90 participants.",
+        "generatedLetter": "To Prof. Ramesh Naidu & HOD CSE. Requesting G-03 venue permission for Friday 4 PM Coding & AI Club workshop.",
+        "status": "Submitted",
+        "currentStageIndex": 1,
+        "workflow": ["Student", "Class Coordinator", "Deputy HOD", "HOD"],
+        "urgency": "Medium",
+        "extractedData": { "Category": "Club Event & Venue Booking", "Venue": "G-03", "Participants": "90" },
+        "assignedCoordinatorId": "COORD_CSE",
+        "assignedCoordinatorName": "Prof. Ramesh Naidu",
+        "assignedDeputyHODId": "DHOD_CSE",
+        "assignedDeputyHODName": "Dr. Meenakshi Sundaram",
+        "assignedHODId": "HOD_CSE",
+        "assignedHODName": "Dr. A. P. Jayaram",
+        "comments": [],
+        "timeline": [
+          { "label": "Student Submitted", "timestamp": "2026-12-29T10:30:00.000Z", "completed": true },
+          { "label": "Class Coordinator Review", "timestamp": "", "completed": false },
+          { "label": "Deputy HOD Review", "timestamp": "", "completed": false },
+          { "label": "HOD Review", "timestamp": "", "completed": false }
+        ],
+        "auditLog": [
+          { "actor": "Arjun Verma", "role": "club_leader", "action": "Submitted", "remark": "Club venue booking request", "timestamp": "2026-12-29T10:30:00.000Z" }
+        ],
+        "createdAt": "2026-12-29T10:30:00.000Z",
+        "updatedAt": "2026-12-29T10:30:00.000Z"
+      },
+      {
+        "id": "IAN-VIIT-003",
+        "title": "Hands-On Deep Learning Bootcamp",
+        "studentName": "SAKKURU BHOMIC",
+        "studentRollNo": "26L31A05DJ",
+        "studentDepartment": "CSE",
+        "studentSection": "CSE-A",
+        "submitterRole": "student",
+        "category": "Technical Workshop & Seminar",
+        "description": "Permission to attend Deep Learning lab session in Lab 2 / G-03 on Wednesday afternoon.",
+        "aiSummary": "Completed workshop approval across Coordinator -> Deputy HOD -> HOD.",
+        "generatedLetter": "Approved Deep Learning Bootcamp request for 26L31A05DJ.",
+        "status": "Approved",
+        "currentStageIndex": 4,
+        "workflow": ["Student", "Class Coordinator", "Deputy HOD", "HOD"],
+        "urgency": "Low",
+        "extractedData": { "Category": "Technical Workshop & Seminar", "Venue": "G-03" },
+        "assignedCoordinatorId": "COORD_CSE",
+        "assignedCoordinatorName": "Prof. Ramesh Naidu",
+        "assignedDeputyHODId": "DHOD_CSE",
+        "assignedDeputyHODName": "Dr. Meenakshi Sundaram",
+        "assignedHODId": "HOD_CSE",
+        "assignedHODName": "Dr. A. P. Jayaram",
+        "comments": [
+          { "author": "Dr. A. P. Jayaram", "role": "hod", "text": "Final approval granted by HOD.", "timestamp": "2026-12-28T16:00:00.000Z" }
+        ],
+        "timeline": [
+          { "label": "Student Submitted", "timestamp": "2026-12-28T10:00:00.000Z", "completed": true },
+          { "label": "Class Coordinator Forwarded", "timestamp": "2026-12-28T11:30:00.000Z", "completed": true },
+          { "label": "Deputy HOD Forwarded", "timestamp": "2026-12-28T14:00:00.000Z", "completed": true },
+          { "label": "HOD Approved", "timestamp": "2026-12-28T16:00:00.000Z", "completed": true }
+        ],
+        "auditLog": [
+          { "actor": "SAKKURU BHOMIC", "role": "student", "action": "Submitted", "timestamp": "2026-12-28T10:00:00.000Z" },
+          { "actor": "Dr. A. P. Jayaram", "role": "hod", "action": "Approved", "remark": "Final approval granted by HOD.", "timestamp": "2026-12-28T16:00:00.000Z" }
+        ],
+        "createdAt": "2026-12-28T10:00:00.000Z",
+        "updatedAt": "2026-12-28T16:00:00.000Z"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "id": "coding-club",
+      "name": "VIIT Coding & AI Club",
+      "teName": "విజ్ఞాన్ కోడింగ్ & ఏఐ క్లబ్",
+      "aliases": ["coding club", "coding", "ai club", "programming club", "hackathon", "కోడింగ్ క్లబ్"],
+      "category": "Technical",
+      "leaderId": "CLUB1",
+      "leaderName": "Arjun Verma",
+      "facultyAdvisor": "Prof. Ramesh Naidu",
+      "meetingDay": "Wed & Fri",
+      "meetingTime": "16:00",
+      "room": "G-03",
+      "nodeId": "f3-g03",
+      "pitchEn": "VIIT Coding & AI Club hosts weekly DSA coding sprints, AI/ML mini-hackathons, and peer mentorship for all branches.",
+      "pitchTe": "VIIT Coding & AI Club లో ప్రతి వారం DSA coding practice, AI/ML workshops, మరియు hackathon prep ఉంటాయి. అన్ని branches వారు join అవ్వొచ్చు.",
+      "highlights": ["Weekly LeetCode Jam", "GenAI & Sarvam Voice Projects", "Smart India Hackathon Prep"],
+      "joinOpen": true
+    },
+    {
+      "id": "robotics-club",
+      "name": "Vignan Robotics & IoT Club",
+      "teName": "విజ్ఞాన్ రోబోటిక్స్ & ఐఓటీ క్లబ్",
+      "aliases": ["robotics club", "robotics", "iot club", "iot", "drone", "hardware", "రోబోటిక్స్ క్లబ్"],
+      "category": "Robotics & Hardware",
+      "leaderId": "CLUB2",
+      "leaderName": "Keerthi Reddy",
+      "facultyAdvisor": "Dr. Srinivas Rao",
+      "meetingDay": "Thursday",
+      "meetingTime": "16:00",
+      "room": "B-31",
+      "nodeId": "f3-b31",
+      "pitchEn": "Vignan Robotics & IoT Club builds autonomous bots, ESP32/Arduino IoT prototypes, and competes in national tech fests.",
+      "pitchTe": "Vignan Robotics & IoT Club లో Arduino, ESP32 IoT sensors, మరియు autonomous robots తయారు చేస్తాము. ప్రతి గురువారం B-31 లో కలుస్తాము.",
+      "highlights": ["Line Follower & Robo-Soccer", "Smart Campus IoT Sensors", "Hands-on Hardware Kits"],
+      "joinOpen": true
+    },
+    {
+      "id": "ecell-club",
+      "name": "E-Cell & Startup Club",
+      "teName": "ఈ-సెల్ స్టార్టప్ క్లబ్",
+      "aliases": ["e-cell", "ecell", "entrepreneurship", "startup club", "ideathon", "స్టార్టప్ క్లబ్"],
+      "category": "Entrepreneurship",
+      "leaderId": "FAC101",
+      "leaderName": "Sneha Nair",
+      "facultyAdvisor": "Prof. Ramesh Naidu",
+      "meetingDay": "Saturday",
+      "meetingTime": "14:00",
+      "room": "AB-04",
+      "nodeId": "f4-ab",
+      "pitchEn": "E-Cell & Startup Club nurtures student founders with idea pitching, product validation, and alumni founder talks.",
+      "pitchTe": "E-Cell & Startup Club లో startup ideas pitching, product design, మరియు founder sessions నిర్వహిస్తాము.",
+      "highlights": ["Campus Idea Pitching", "Product Design Sprints"],
+      "joinOpen": true
+    },
+    {
+      "id": "cultural-club",
+      "name": "Nritya & Music Cultural Club",
+      "teName": "నృత్య & మ్యూజిక్ కల్చరల్ క్లబ్",
+      "aliases": ["cultural club", "cultural", "dance", "music", "singing", "nritya", "కల్చరల్ క్లబ్"],
+      "category": "Cultural & Arts",
+      "leaderId": "FAC105",
+      "leaderName": "Karthikeya Sharma",
+      "facultyAdvisor": "Ms. Anitha Sharma",
+      "meetingDay": "Friday",
+      "meetingTime": "16:30",
+      "room": "Auditorium",
+      "nodeId": "auditorium",
+      "pitchEn": "Nritya & Music Cultural Club organizes college fest performances, acoustic jam evenings, and inter-college cultural competitions.",
+      "pitchTe": "Nritya & Music Cultural Club లో dance, singing, మరియు college fest cultural programs నిర్వహిస్తాము.",
+      "highlights": ["Vista Annual Fest", "Friday Jam Sessions"],
+      "joinOpen": true
+    }
+  ],
+  "canteens": [
+    {
+      "id": "canteen-main",
+      "name": "Annapurna Main Canteen",
+      "teName": "అన్నపూర్ణ మెయిన్ క్యాంటీన్",
+      "nodeId": "main-canteen"
+    },
+    {
+      "id": "canteen-mini",
+      "name": "Mini Canteen & Food Court",
+      "teName": "మినీ క్యాంటీన్",
+      "nodeId": "mini-canteen"
+    }
+  ],
+  "seedCanteenMenu": [
+    { "id": "main-biryani", "canteenId": "canteen-main", "itemName": "Chicken Biryani", "aliases": ["biryani", "chicken biryani", "బిర్యానీ", "చికెన్ బిర్యానీ"], "price": 120, "available": true, "category": "Meals" },
+    { "id": "main-veg-biryani", "canteenId": "canteen-main", "itemName": "Veg Biryani", "aliases": ["veg biryani", "వెజ్ బిర్యానీ"], "price": 90, "available": true, "category": "Meals" },
+    { "id": "main-dosa", "canteenId": "canteen-main", "itemName": "Masala Dosa", "aliases": ["dosa", "masala dosa", "దోశ", "మసాలా దోశ"], "price": 45, "available": true, "category": "Tiffin" },
+    { "id": "main-idli", "canteenId": "canteen-main", "itemName": "Idli Sambar (3 pcs)", "aliases": ["idli", "idly", "ఇడ్లీ"], "price": 30, "available": true, "category": "Tiffin" },
+    { "id": "main-meals", "canteenId": "canteen-main", "itemName": "South Indian Meals", "aliases": ["meals", "thali", "lunch", "భోజనం", "మీల్స్"], "price": 75, "available": true, "category": "Meals" },
+    { "id": "main-fried-rice", "canteenId": "canteen-main", "itemName": "Egg Fried Rice", "aliases": ["fried rice", "egg fried rice", "ఫ్రైడ్ రైస్"], "price": 80, "available": true, "category": "Fast Food" },
+    { "id": "main-chai", "canteenId": "canteen-main", "itemName": "Irani Chai", "aliases": ["chai", "tea", "టీ", "చాయ్"], "price": 15, "available": true, "category": "Beverages" },
+    { "id": "main-samosa", "canteenId": "canteen-main", "itemName": "Onion Samosa (2 pcs)", "aliases": ["samosa", "సమోసా"], "price": 20, "available": true, "category": "Snacks" },
+
+    { "id": "mini-biryani", "canteenId": "canteen-mini", "itemName": "Chicken Biryani", "aliases": ["biryani", "chicken biryani", "బిర్యానీ", "చికెన్ బిర్యానీ"], "price": 135, "available": true, "category": "Meals" },
+    { "id": "mini-dosa", "canteenId": "canteen-mini", "itemName": "Masala Dosa", "aliases": ["dosa", "masala dosa", "దోశ", "మసాలా దోశ"], "price": 40, "available": true, "category": "Tiffin" },
+    { "id": "mini-fried-rice", "canteenId": "canteen-mini", "itemName": "Egg Fried Rice", "aliases": ["fried rice", "egg fried rice", "ఫ్రైడ్ రైస్"], "price": 75, "available": true, "category": "Fast Food" },
+    { "id": "mini-chai", "canteenId": "canteen-mini", "itemName": "Ginger Tea", "aliases": ["chai", "tea", "టీ", "చాయ్"], "price": 12, "available": true, "category": "Beverages" },
+    { "id": "mini-coffee", "canteenId": "canteen-mini", "itemName": "Cold Coffee", "aliases": ["coffee", "cold coffee", "కాఫీ"], "price": 45, "available": true, "category": "Beverages" },
+    { "id": "mini-puff", "canteenId": "canteen-mini", "itemName": "Paneer Puff", "aliases": ["puff", "paneer puff", "పఫ్"], "price": 25, "available": true, "category": "Snacks" },
+    { "id": "mini-samosa", "canteenId": "canteen-mini", "itemName": "Aloo Samosa (2 pcs)", "aliases": ["samosa", "సమోసా"], "price": 22, "available": true, "category": "Snacks" }
+  ],
+  "demoCredentials": {
+    "studentRoll": "26L31A05DJ",
+    "staffId": "FAC101",
+    "staffPassword": "staff123",
+    "canteenAccounts": [
+      { "id": "CANTEEN1", "password": "canteen1", "label": "Annapurna Main Canteen" },
+      { "id": "CANTEEN2", "password": "canteen2", "label": "Mini Canteen & Food Court" }
+    ],
+    "clubAccounts": [
+      { "id": "CLUB1", "password": "club1", "label": "Club Leader: Coding & AI (CLUB1)" },
+      { "id": "CLUB2", "password": "club2", "label": "Club Leader: Robotics (CLUB2)" }
+    ],
+    "hierarchyAccounts": [
+      { "id": "COORD_CSE", "password": "coord1", "label": "Coordinator (COORD_CSE)", "role": "class_coordinator" },
+      { "id": "DHOD_CSE", "password": "dhod1", "label": "Deputy HOD (DHOD_CSE)", "role": "deputy_hod" },
+      { "id": "HOD_CSE", "password": "hod1", "label": "HOD (HOD_CSE)", "role": "hod" },
+      { "id": "DEAN1", "password": "admin1", "label": "Dean / Admin (DEAN1)", "role": "admin" }
+    ]
+  }
+}

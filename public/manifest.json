@@ -1,0 +1,17 @@
+{
+  "name": "VOX — Voice Campus Assistant",
+  "short_name": "VOX",
+  "description": "Bilingual Telugu/English speech-to-speech campus assistant for attendance, timetable, campus navigation, and canteen prices.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ea",
+  "theme_color": "#6b4fa0",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
